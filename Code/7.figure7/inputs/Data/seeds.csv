@@ -1,0 +1,2551 @@
+﻿stage,year,code,iso,name,size_including_seed
+upstream,2015,4,AFG,Afghanistan,1
+upstream,2015,8,ALB,Albania,1
+upstream,2015,10,ATA,Antarctica,1
+upstream,2015,12,DZA,Algeria,1
+upstream,2015,16,ASM,American Samoa,1
+upstream,2015,20,AND,Andorra,1
+upstream,2015,24,AGO,Angola,1
+upstream,2015,28,ATG,Antigua and Barbuda,1
+upstream,2015,31,AZE,Azerbaijan,1
+upstream,2015,32,ARG,Argentina,1
+upstream,2015,36,AUS,Australia,179
+upstream,2015,40,AUT,Austria,8
+upstream,2015,44,BHS,Bahamas,1
+upstream,2015,48,BHR,Bahrain,1
+upstream,2015,50,BGD,Bangladesh,1
+upstream,2015,51,ARM,Armenia,1
+upstream,2015,52,BRB,Barbados,1
+upstream,2015,56,BEL,Belgium,3
+upstream,2015,60,BMU,Bermuda,1
+upstream,2015,64,BTN,Bhutan,1
+upstream,2015,68,BOL,Bolivia (Plurinational State of),1
+upstream,2015,70,BIH,Bosnia Herzegovina,1
+upstream,2015,72,BWA,Botswana,1
+upstream,2015,76,BRA,Brazil,5
+upstream,2015,84,BLZ,Belize,1
+upstream,2015,90,SLB,Solomon Isds,1
+upstream,2015,92,VGB,Br. Virgin Isds,1
+upstream,2015,96,BRN,Brunei Darussalam,1
+upstream,2015,100,BGR,Bulgaria,1
+upstream,2015,104,MMR,Myanmar,1
+upstream,2015,108,BDI,Burundi,1
+upstream,2015,112,BLR,Belarus,1
+upstream,2015,116,KHM,Cambodia,1
+upstream,2015,120,CMR,Cameroon,1
+upstream,2015,124,CAN,Canada,3
+upstream,2015,132,CPV,Cabo Verde,1
+upstream,2015,136,CYM,Cayman Isds,1
+upstream,2015,144,LKA,Sri Lanka,1
+upstream,2015,148,TCD,Chad,1
+upstream,2015,152,CHL,Chile,1
+upstream,2015,156,CHN,China,50
+upstream,2015,170,COL,Colombia,3
+upstream,2015,174,COM,Comoros,1
+upstream,2015,178,COG,Congo,1
+upstream,2015,180,COD,Dem. Rep. of the Congo,1
+upstream,2015,184,COK,Cook Isds,1
+upstream,2015,188,CRI,Costa Rica,1
+upstream,2015,191,HRV,Croatia,3
+upstream,2015,192,CUB,Cuba,1
+upstream,2015,196,CYP,Cyprus,1
+upstream,2015,203,CZE,Czechia,2
+upstream,2015,204,BEN,Benin,1
+upstream,2015,208,DNK,Denmark,2
+upstream,2015,212,DMA,Dominica,2
+upstream,2015,214,DOM,Dominican Rep.,1
+upstream,2015,218,ECU,Ecuador,1
+upstream,2015,222,SLV,El Salvador,1
+upstream,2015,226,GNQ,Equatorial Guinea,1
+upstream,2015,231,ETH,Ethiopia,1
+upstream,2015,232,ERI,Eritrea,1
+upstream,2015,233,EST,Estonia,1
+upstream,2015,234,FRO,Faroe Isds,1
+upstream,2015,238,FLK,Falkland Isds (Malvinas),1
+upstream,2015,242,FJI,Fiji,1
+upstream,2015,246,FIN,Finland,2
+upstream,2015,251,FRA,France,17
+upstream,2015,258,PYF,French Polynesia,1
+upstream,2015,262,DJI,Djibouti,1
+upstream,2015,266,GAB,Gabon,1
+upstream,2015,268,GEO,Georgia,1
+upstream,2015,270,GMB,Gambia,1
+upstream,2015,275,PSE,State of Palestine,1
+upstream,2015,276,DEU,Germany,167
+upstream,2015,288,GHA,Ghana,1
+upstream,2015,292,GIB,Gibraltar,1
+upstream,2015,296,KIR,Kiribati,1
+upstream,2015,300,GRC,Greece,3
+upstream,2015,304,GRL,Greenland,1
+upstream,2015,308,GRD,Grenada,1
+upstream,2015,320,GTM,Guatemala,3
+upstream,2015,324,GIN,Guinea,1
+upstream,2015,328,GUY,Guyana,1
+upstream,2015,332,HTI,Haiti,1
+upstream,2015,340,HND,Honduras,1
+upstream,2015,344,HKG,"China, Hong Kong SAR",6
+upstream,2015,348,HUN,Hungary,2
+upstream,2015,352,ISL,Iceland,1
+upstream,2015,360,IDN,Indonesia,2
+upstream,2015,364,IRN,Iran,4
+upstream,2015,368,IRQ,Iraq,1
+upstream,2015,372,IRL,Ireland,1
+upstream,2015,376,ISR,Israel,1
+upstream,2015,380,ITA,Italy,39
+upstream,2015,384,CIV,Côte d'Ivoire,3
+upstream,2015,388,JAM,Jamaica,1
+upstream,2015,392,JPN,Japan,2
+upstream,2015,398,KAZ,Kazakhstan,2
+upstream,2015,400,JOR,Jordan,2
+upstream,2015,404,KEN,Kenya,3
+upstream,2015,408,PRK,Dem. People's Rep. of Korea,1
+upstream,2015,410,KOR,Rep. of Korea,2
+upstream,2015,414,KWT,Kuwait,1
+upstream,2015,417,KGZ,Kyrgyzstan,1
+upstream,2015,418,LAO,Lao People's Dem. Rep.,1
+upstream,2015,422,LBN,Lebanon,2
+upstream,2015,426,LSO,Lesotho,1
+upstream,2015,428,LVA,Latvia,1
+upstream,2015,430,LBR,Liberia,1
+upstream,2015,434,LBY,Libya,1
+upstream,2015,440,LTU,Lithuania,2
+upstream,2015,442,LUX,Luxembourg,1
+upstream,2015,446,MAC,"China, Macao SAR",1
+upstream,2015,450,MDG,Madagascar,2
+upstream,2015,454,MWI,Malawi,1
+upstream,2015,458,MYS,Malaysia,5
+upstream,2015,462,MDV,Maldives,1
+upstream,2015,466,MLI,Mali,1
+upstream,2015,470,MLT,Malta,1
+upstream,2015,478,MRT,Mauritania,1
+upstream,2015,480,MUS,Mauritius,1
+upstream,2015,484,MEX,Mexico,3
+upstream,2015,490,S19,"Other Asia, nes",5
+upstream,2015,496,MNG,Mongolia,1
+upstream,2015,498,MDA,Rep. of Moldova,1
+upstream,2015,499,MNE,Montenegro,1
+upstream,2015,504,MAR,Morocco,1
+upstream,2015,508,MOZ,Mozambique,1
+upstream,2015,512,OMN,Oman,1
+upstream,2015,516,NAM,Namibia,1
+upstream,2015,524,NPL,Nepal,1
+upstream,2015,528,NLD,Netherlands,167
+upstream,2015,531,CUW,Curaçao,1
+upstream,2015,533,ABW,Aruba,1
+upstream,2015,534,SXM,Sint Maarten,1
+upstream,2015,535,BES,Bonaire,1
+upstream,2015,540,NCL,New Caledonia,1
+upstream,2015,548,VUT,Vanuatu,1
+upstream,2015,554,NZL,New Zealand,9
+upstream,2015,558,NIC,Nicaragua,1
+upstream,2015,562,NER,Niger,1
+upstream,2015,566,NGA,Nigeria,1
+upstream,2015,574,NFK,Norfolk Isds,1
+upstream,2015,579,NOR,Norway,1
+upstream,2015,581,UMI,United States Minor Outlying Islands,1
+upstream,2015,584,MHL,Marshall Isds,1
+upstream,2015,585,PLW,Palau,1
+upstream,2015,586,PAK,Pakistan,2
+upstream,2015,591,PAN,Panama,1
+upstream,2015,598,PNG,Papua New Guinea,1
+upstream,2015,600,PRY,Paraguay,1
+upstream,2015,604,PER,Peru,1
+upstream,2015,608,PHL,Philippines,1
+upstream,2015,616,POL,Poland,1
+upstream,2015,620,PRT,Portugal,2
+upstream,2015,634,QAT,Qatar,1
+upstream,2015,642,ROU,Romania,1
+upstream,2015,643,RUS,Russian Federation,14
+upstream,2015,646,RWA,Rwanda,2
+upstream,2015,652,BLM,Saint Barthélemy,1
+upstream,2015,659,KNA,Saint Kitts and Nevis,1
+upstream,2015,660,AIA,Anguilla,1
+upstream,2015,662,LCA,Saint Lucia,1
+upstream,2015,666,SPM,Saint Pierre and Miquelon,1
+upstream,2015,670,VCT,Saint Vincent and the Grenadines,1
+upstream,2015,678,STP,Sao Tome and Principe,1
+upstream,2015,682,SAU,Saudi Arabia,1
+upstream,2015,686,SEN,Senegal,2
+upstream,2015,688,SRB,Serbia,1
+upstream,2015,690,SYC,Seychelles,1
+upstream,2015,694,SLE,Sierra Leone,1
+upstream,2015,699,IND,India,9
+upstream,2015,702,SGP,Singapore,1
+upstream,2015,703,SVK,Slovakia,3
+upstream,2015,704,VNM,Viet Nam,1
+upstream,2015,705,SVN,Slovenia,2
+upstream,2015,706,SOM,Somalia,1
+upstream,2015,710,ZAF,South Africa,6
+upstream,2015,716,ZWE,Zimbabwe,8
+upstream,2015,724,ESP,Spain,45
+upstream,2015,729,SDN,Sudan,1
+upstream,2015,740,SUR,Suriname,1
+upstream,2015,748,SWZ,Eswatini,1
+upstream,2015,752,SWE,Sweden,5
+upstream,2015,757,CHE,Switzerland,18
+upstream,2015,760,SYR,Syria,1
+upstream,2015,762,TJK,Tajikistan,1
+upstream,2015,764,THA,Thailand,1
+upstream,2015,768,TGO,Togo,1
+upstream,2015,780,TTO,Trinidad and Tobago,1
+upstream,2015,784,ARE,United Arab Emirates,2
+upstream,2015,788,TUN,Tunisia,1
+upstream,2015,792,TUR,Türkiye,13
+upstream,2015,795,TKM,Turkmenistan,1
+upstream,2015,796,TCA,Turks and Caicos Isds,1
+upstream,2015,800,UGA,Uganda,1
+upstream,2015,804,UKR,Ukraine,2
+upstream,2015,807,MKD,North Macedonia,2
+upstream,2015,818,EGY,Egypt,3
+upstream,2015,826,GBR,United Kingdom,5
+upstream,2015,834,TZA,United Rep. of Tanzania,1
+upstream,2015,842,USA,USA,57
+upstream,2015,854,BFA,Burkina Faso,1
+upstream,2015,858,URY,Uruguay,1
+upstream,2015,860,UZB,Uzbekistan,1
+upstream,2015,862,VEN,Venezuela,1
+upstream,2015,876,WLF,Wallis and Futuna Isds,1
+upstream,2015,882,WSM,Samoa,1
+upstream,2015,887,YEM,Yemen,1
+upstream,2015,894,ZMB,Zambia,12
+upstream,2018,4,AFG,Afghanistan,1
+upstream,2018,8,ALB,Albania,1
+upstream,2018,10,ATA,Antarctica,1
+upstream,2018,12,DZA,Algeria,1
+upstream,2018,16,ASM,American Samoa,1
+upstream,2018,20,AND,Andorra,1
+upstream,2018,24,AGO,Angola,1
+upstream,2018,28,ATG,Antigua and Barbuda,1
+upstream,2018,31,AZE,Azerbaijan,1
+upstream,2018,32,ARG,Argentina,1
+upstream,2018,36,AUS,Australia,60
+upstream,2018,40,AUT,Austria,8
+upstream,2018,44,BHS,Bahamas,1
+upstream,2018,48,BHR,Bahrain,1
+upstream,2018,50,BGD,Bangladesh,1
+upstream,2018,51,ARM,Armenia,1
+upstream,2018,52,BRB,Barbados,1
+upstream,2018,56,BEL,Belgium,4
+upstream,2018,60,BMU,Bermuda,1
+upstream,2018,64,BTN,Bhutan,1
+upstream,2018,68,BOL,Bolivia (Plurinational State of),1
+upstream,2018,70,BIH,Bosnia Herzegovina,1
+upstream,2018,72,BWA,Botswana,1
+upstream,2018,76,BRA,Brazil,5
+upstream,2018,80,ATB,Br. Antarctic Terr.,1
+upstream,2018,84,BLZ,Belize,1
+upstream,2018,90,SLB,Solomon Isds,1
+upstream,2018,92,VGB,Br. Virgin Isds,1
+upstream,2018,96,BRN,Brunei Darussalam,1
+upstream,2018,100,BGR,Bulgaria,2
+upstream,2018,104,MMR,Myanmar,1
+upstream,2018,108,BDI,Burundi,1
+upstream,2018,112,BLR,Belarus,1
+upstream,2018,116,KHM,Cambodia,1
+upstream,2018,120,CMR,Cameroon,2
+upstream,2018,124,CAN,Canada,1
+upstream,2018,132,CPV,Cabo Verde,1
+upstream,2018,136,CYM,Cayman Isds,1
+upstream,2018,140,CAF,Central African Rep.,1
+upstream,2018,144,LKA,Sri Lanka,1
+upstream,2018,148,TCD,Chad,1
+upstream,2018,152,CHL,Chile,1
+upstream,2018,156,CHN,China,52
+upstream,2018,170,COL,Colombia,2
+upstream,2018,174,COM,Comoros,1
+upstream,2018,178,COG,Congo,1
+upstream,2018,180,COD,Dem. Rep. of the Congo,1
+upstream,2018,184,COK,Cook Isds,1
+upstream,2018,188,CRI,Costa Rica,2
+upstream,2018,191,HRV,Croatia,2
+upstream,2018,192,CUB,Cuba,2
+upstream,2018,196,CYP,Cyprus,1
+upstream,2018,203,CZE,Czechia,1
+upstream,2018,204,BEN,Benin,1
+upstream,2018,208,DNK,Denmark,3
+upstream,2018,212,DMA,Dominica,1
+upstream,2018,214,DOM,Dominican Rep.,1
+upstream,2018,218,ECU,Ecuador,1
+upstream,2018,222,SLV,El Salvador,1
+upstream,2018,226,GNQ,Equatorial Guinea,1
+upstream,2018,231,ETH,Ethiopia,1
+upstream,2018,233,EST,Estonia,1
+upstream,2018,234,FRO,Faroe Isds,1
+upstream,2018,242,FJI,Fiji,4
+upstream,2018,246,FIN,Finland,2
+upstream,2018,251,FRA,France,14
+upstream,2018,258,PYF,French Polynesia,1
+upstream,2018,262,DJI,Djibouti,1
+upstream,2018,266,GAB,Gabon,1
+upstream,2018,268,GEO,Georgia,1
+upstream,2018,270,GMB,Gambia,1
+upstream,2018,275,PSE,State of Palestine,1
+upstream,2018,276,DEU,Germany,26
+upstream,2018,288,GHA,Ghana,1
+upstream,2018,292,GIB,Gibraltar,1
+upstream,2018,296,KIR,Kiribati,1
+upstream,2018,300,GRC,Greece,2
+upstream,2018,304,GRL,Greenland,1
+upstream,2018,308,GRD,Grenada,1
+upstream,2018,316,GUM,Guam,1
+upstream,2018,320,GTM,Guatemala,4
+upstream,2018,324,GIN,Guinea,1
+upstream,2018,328,GUY,Guyana,1
+upstream,2018,332,HTI,Haiti,1
+upstream,2018,340,HND,Honduras,1
+upstream,2018,344,HKG,"China, Hong Kong SAR",1
+upstream,2018,348,HUN,Hungary,1
+upstream,2018,352,ISL,Iceland,1
+upstream,2018,360,IDN,Indonesia,2
+upstream,2018,364,IRN,Iran,4
+upstream,2018,368,IRQ,Iraq,1
+upstream,2018,372,IRL,Ireland,1
+upstream,2018,376,ISR,Israel,2
+upstream,2018,380,ITA,Italy,31
+upstream,2018,384,CIV,Côte d'Ivoire,3
+upstream,2018,388,JAM,Jamaica,1
+upstream,2018,392,JPN,Japan,2
+upstream,2018,398,KAZ,Kazakhstan,1
+upstream,2018,400,JOR,Jordan,2
+upstream,2018,404,KEN,Kenya,3
+upstream,2018,408,PRK,Dem. People's Rep. of Korea,1
+upstream,2018,410,KOR,Rep. of Korea,5
+upstream,2018,414,KWT,Kuwait,1
+upstream,2018,417,KGZ,Kyrgyzstan,1
+upstream,2018,418,LAO,Lao People's Dem. Rep.,1
+upstream,2018,422,LBN,Lebanon,1
+upstream,2018,426,LSO,Lesotho,1
+upstream,2018,428,LVA,Latvia,1
+upstream,2018,430,LBR,Liberia,1
+upstream,2018,434,LBY,Libya,1
+upstream,2018,440,LTU,Lithuania,1
+upstream,2018,442,LUX,Luxembourg,1
+upstream,2018,446,MAC,"China, Macao SAR",1
+upstream,2018,450,MDG,Madagascar,2
+upstream,2018,454,MWI,Malawi,1
+upstream,2018,458,MYS,Malaysia,7
+upstream,2018,462,MDV,Maldives,1
+upstream,2018,466,MLI,Mali,1
+upstream,2018,470,MLT,Malta,1
+upstream,2018,478,MRT,Mauritania,1
+upstream,2018,480,MUS,Mauritius,1
+upstream,2018,484,MEX,Mexico,2
+upstream,2018,490,S19,"Other Asia, nes",3
+upstream,2018,496,MNG,Mongolia,1
+upstream,2018,498,MDA,Rep. of Moldova,1
+upstream,2018,499,MNE,Montenegro,1
+upstream,2018,500,MSR,Montserrat,1
+upstream,2018,504,MAR,Morocco,2
+upstream,2018,508,MOZ,Mozambique,2
+upstream,2018,512,OMN,Oman,1
+upstream,2018,516,NAM,Namibia,1
+upstream,2018,524,NPL,Nepal,1
+upstream,2018,528,NLD,Netherlands,126
+upstream,2018,531,CUW,Curaçao,1
+upstream,2018,533,ABW,Aruba,1
+upstream,2018,534,SXM,Sint Maarten,1
+upstream,2018,535,BES,Bonaire,1
+upstream,2018,540,NCL,New Caledonia,1
+upstream,2018,548,VUT,Vanuatu,1
+upstream,2018,554,NZL,New Zealand,7
+upstream,2018,558,NIC,Nicaragua,1
+upstream,2018,562,NER,Niger,1
+upstream,2018,566,NGA,Nigeria,1
+upstream,2018,579,NOR,Norway,2
+upstream,2018,583,FSM,FS Micronesia,1
+upstream,2018,584,MHL,Marshall Isds,1
+upstream,2018,585,PLW,Palau,1
+upstream,2018,586,PAK,Pakistan,3
+upstream,2018,591,PAN,Panama,1
+upstream,2018,598,PNG,Papua New Guinea,1
+upstream,2018,600,PRY,Paraguay,1
+upstream,2018,604,PER,Peru,1
+upstream,2018,608,PHL,Philippines,1
+upstream,2018,616,POL,Poland,2
+upstream,2018,620,PRT,Portugal,3
+upstream,2018,624,GNB,Guinea-Bissau,1
+upstream,2018,626,TLS,Timor-Leste,1
+upstream,2018,634,QAT,Qatar,1
+upstream,2018,642,ROU,Romania,1
+upstream,2018,643,RUS,Russian Federation,14
+upstream,2018,646,RWA,Rwanda,6
+upstream,2018,652,BLM,Saint Barthélemy,1
+upstream,2018,659,KNA,Saint Kitts and Nevis,1
+upstream,2018,660,AIA,Anguilla,1
+upstream,2018,662,LCA,Saint Lucia,1
+upstream,2018,670,VCT,Saint Vincent and the Grenadines,1
+upstream,2018,674,SMR,San Marino,1
+upstream,2018,678,STP,Sao Tome and Principe,1
+upstream,2018,682,SAU,Saudi Arabia,2
+upstream,2018,686,SEN,Senegal,2
+upstream,2018,688,SRB,Serbia,1
+upstream,2018,690,SYC,Seychelles,1
+upstream,2018,694,SLE,Sierra Leone,1
+upstream,2018,699,IND,India,19
+upstream,2018,702,SGP,Singapore,1
+upstream,2018,703,SVK,Slovakia,3
+upstream,2018,704,VNM,Viet Nam,1
+upstream,2018,705,SVN,Slovenia,2
+upstream,2018,706,SOM,Somalia,1
+upstream,2018,710,ZAF,South Africa,8
+upstream,2018,716,ZWE,Zimbabwe,11
+upstream,2018,724,ESP,Spain,48
+upstream,2018,728,SSD,South Sudan,1
+upstream,2018,729,SDN,Sudan,1
+upstream,2018,740,SUR,Suriname,1
+upstream,2018,748,SWZ,Eswatini,1
+upstream,2018,752,SWE,Sweden,4
+upstream,2018,757,CHE,Switzerland,15
+upstream,2018,760,SYR,Syria,1
+upstream,2018,762,TJK,Tajikistan,1
+upstream,2018,764,THA,Thailand,2
+upstream,2018,768,TGO,Togo,1
+upstream,2018,772,TKL,Tokelau,1
+upstream,2018,776,TON,Tonga,1
+upstream,2018,780,TTO,Trinidad and Tobago,3
+upstream,2018,784,ARE,United Arab Emirates,1
+upstream,2018,788,TUN,Tunisia,1
+upstream,2018,792,TUR,Türkiye,11
+upstream,2018,795,TKM,Turkmenistan,1
+upstream,2018,796,TCA,Turks and Caicos Isds,1
+upstream,2018,800,UGA,Uganda,1
+upstream,2018,804,UKR,Ukraine,1
+upstream,2018,807,MKD,North Macedonia,2
+upstream,2018,818,EGY,Egypt,4
+upstream,2018,826,GBR,United Kingdom,4
+upstream,2018,834,TZA,United Rep. of Tanzania,1
+upstream,2018,842,USA,USA,54
+upstream,2018,854,BFA,Burkina Faso,1
+upstream,2018,858,URY,Uruguay,1
+upstream,2018,860,UZB,Uzbekistan,1
+upstream,2018,862,VEN,Venezuela,1
+upstream,2018,876,WLF,Wallis and Futuna Isds,1
+upstream,2018,882,WSM,Samoa,2
+upstream,2018,887,YEM,Yemen,1
+upstream,2018,894,ZMB,Zambia,1
+upstream,2021,4,AFG,Afghanistan,1
+upstream,2021,8,ALB,Albania,1
+upstream,2021,10,ATA,Antarctica,1
+upstream,2021,12,DZA,Algeria,1
+upstream,2021,20,AND,Andorra,1
+upstream,2021,24,AGO,Angola,1
+upstream,2021,28,ATG,Antigua and Barbuda,1
+upstream,2021,31,AZE,Azerbaijan,1
+upstream,2021,32,ARG,Argentina,1
+upstream,2021,36,AUS,Australia,177
+upstream,2021,40,AUT,Austria,8
+upstream,2021,44,BHS,Bahamas,1
+upstream,2021,48,BHR,Bahrain,1
+upstream,2021,50,BGD,Bangladesh,1
+upstream,2021,51,ARM,Armenia,1
+upstream,2021,52,BRB,Barbados,1
+upstream,2021,56,BEL,Belgium,3
+upstream,2021,60,BMU,Bermuda,1
+upstream,2021,64,BTN,Bhutan,1
+upstream,2021,68,BOL,Bolivia (Plurinational State of),1
+upstream,2021,70,BIH,Bosnia Herzegovina,3
+upstream,2021,72,BWA,Botswana,1
+upstream,2021,76,BRA,Brazil,4
+upstream,2021,84,BLZ,Belize,1
+upstream,2021,92,VGB,Br. Virgin Isds,1
+upstream,2021,96,BRN,Brunei Darussalam,1
+upstream,2021,100,BGR,Bulgaria,2
+upstream,2021,104,MMR,Myanmar,1
+upstream,2021,108,BDI,Burundi,1
+upstream,2021,112,BLR,Belarus,2
+upstream,2021,116,KHM,Cambodia,1
+upstream,2021,120,CMR,Cameroon,3
+upstream,2021,124,CAN,Canada,4
+upstream,2021,132,CPV,Cabo Verde,1
+upstream,2021,136,CYM,Cayman Isds,1
+upstream,2021,140,CAF,Central African Rep.,1
+upstream,2021,144,LKA,Sri Lanka,1
+upstream,2021,148,TCD,Chad,4
+upstream,2021,152,CHL,Chile,1
+upstream,2021,156,CHN,China,47
+upstream,2021,170,COL,Colombia,1
+upstream,2021,174,COM,Comoros,1
+upstream,2021,178,COG,Congo,1
+upstream,2021,180,COD,Dem. Rep. of the Congo,1
+upstream,2021,188,CRI,Costa Rica,1
+upstream,2021,191,HRV,Croatia,2
+upstream,2021,192,CUB,Cuba,2
+upstream,2021,196,CYP,Cyprus,1
+upstream,2021,203,CZE,Czechia,1
+upstream,2021,204,BEN,Benin,1
+upstream,2021,208,DNK,Denmark,2
+upstream,2021,212,DMA,Dominica,1
+upstream,2021,214,DOM,Dominican Rep.,1
+upstream,2021,218,ECU,Ecuador,1
+upstream,2021,222,SLV,El Salvador,1
+upstream,2021,226,GNQ,Equatorial Guinea,1
+upstream,2021,231,ETH,Ethiopia,1
+upstream,2021,232,ERI,Eritrea,1
+upstream,2021,233,EST,Estonia,1
+upstream,2021,234,FRO,Faroe Isds,1
+upstream,2021,238,FLK,Falkland Isds (Malvinas),1
+upstream,2021,242,FJI,Fiji,2
+upstream,2021,246,FIN,Finland,1
+upstream,2021,251,FRA,France,22
+upstream,2021,258,PYF,French Polynesia,1
+upstream,2021,262,DJI,Djibouti,2
+upstream,2021,266,GAB,Gabon,2
+upstream,2021,268,GEO,Georgia,1
+upstream,2021,270,GMB,Gambia,1
+upstream,2021,275,PSE,State of Palestine,1
+upstream,2021,276,DEU,Germany,99
+upstream,2021,288,GHA,Ghana,1
+upstream,2021,292,GIB,Gibraltar,1
+upstream,2021,300,GRC,Greece,3
+upstream,2021,304,GRL,Greenland,1
+upstream,2021,308,GRD,Grenada,1
+upstream,2021,320,GTM,Guatemala,3
+upstream,2021,324,GIN,Guinea,1
+upstream,2021,328,GUY,Guyana,1
+upstream,2021,332,HTI,Haiti,1
+upstream,2021,340,HND,Honduras,1
+upstream,2021,344,HKG,"China, Hong Kong SAR",2
+upstream,2021,348,HUN,Hungary,2
+upstream,2021,352,ISL,Iceland,1
+upstream,2021,360,IDN,Indonesia,2
+upstream,2021,364,IRN,Iran,3
+upstream,2021,368,IRQ,Iraq,1
+upstream,2021,372,IRL,Ireland,1
+upstream,2021,376,ISR,Israel,2
+upstream,2021,380,ITA,Italy,26
+upstream,2021,384,CIV,Côte d'Ivoire,1
+upstream,2021,388,JAM,Jamaica,1
+upstream,2021,392,JPN,Japan,3
+upstream,2021,398,KAZ,Kazakhstan,1
+upstream,2021,400,JOR,Jordan,3
+upstream,2021,404,KEN,Kenya,6
+upstream,2021,408,PRK,Dem. People's Rep. of Korea,1
+upstream,2021,410,KOR,Rep. of Korea,3
+upstream,2021,414,KWT,Kuwait,1
+upstream,2021,417,KGZ,Kyrgyzstan,1
+upstream,2021,418,LAO,Lao People's Dem. Rep.,1
+upstream,2021,422,LBN,Lebanon,2
+upstream,2021,426,LSO,Lesotho,1
+upstream,2021,428,LVA,Latvia,1
+upstream,2021,430,LBR,Liberia,1
+upstream,2021,434,LBY,Libya,1
+upstream,2021,440,LTU,Lithuania,1
+upstream,2021,442,LUX,Luxembourg,1
+upstream,2021,446,MAC,"China, Macao SAR",1
+upstream,2021,450,MDG,Madagascar,1
+upstream,2021,454,MWI,Malawi,1
+upstream,2021,458,MYS,Malaysia,5
+upstream,2021,462,MDV,Maldives,1
+upstream,2021,466,MLI,Mali,1
+upstream,2021,470,MLT,Malta,1
+upstream,2021,478,MRT,Mauritania,1
+upstream,2021,480,MUS,Mauritius,2
+upstream,2021,484,MEX,Mexico,39
+upstream,2021,490,S19,"Other Asia, nes",3
+upstream,2021,496,MNG,Mongolia,1
+upstream,2021,498,MDA,Rep. of Moldova,1
+upstream,2021,499,MNE,Montenegro,1
+upstream,2021,500,MSR,Montserrat,1
+upstream,2021,504,MAR,Morocco,2
+upstream,2021,508,MOZ,Mozambique,1
+upstream,2021,512,OMN,Oman,1
+upstream,2021,516,NAM,Namibia,1
+upstream,2021,524,NPL,Nepal,1
+upstream,2021,528,NLD,Netherlands,106
+upstream,2021,531,CUW,Curaçao,1
+upstream,2021,533,ABW,Aruba,1
+upstream,2021,534,SXM,Sint Maarten,1
+upstream,2021,535,BES,Bonaire,1
+upstream,2021,540,NCL,New Caledonia,1
+upstream,2021,548,VUT,Vanuatu,1
+upstream,2021,554,NZL,New Zealand,2
+upstream,2021,558,NIC,Nicaragua,1
+upstream,2021,562,NER,Niger,1
+upstream,2021,566,NGA,Nigeria,1
+upstream,2021,579,NOR,Norway,1
+upstream,2021,581,UMI,United States Minor Outlying Islands,1
+upstream,2021,583,FSM,FS Micronesia,1
+upstream,2021,584,MHL,Marshall Isds,1
+upstream,2021,586,PAK,Pakistan,1
+upstream,2021,591,PAN,Panama,1
+upstream,2021,598,PNG,Papua New Guinea,1
+upstream,2021,600,PRY,Paraguay,1
+upstream,2021,604,PER,Peru,1
+upstream,2021,608,PHL,Philippines,1
+upstream,2021,616,POL,Poland,2
+upstream,2021,620,PRT,Portugal,1
+upstream,2021,634,QAT,Qatar,1
+upstream,2021,642,ROU,Romania,1
+upstream,2021,643,RUS,Russian Federation,35
+upstream,2021,646,RWA,Rwanda,1
+upstream,2021,652,BLM,Saint Barthélemy,1
+upstream,2021,659,KNA,Saint Kitts and Nevis,1
+upstream,2021,660,AIA,Anguilla,1
+upstream,2021,662,LCA,Saint Lucia,1
+upstream,2021,666,SPM,Saint Pierre and Miquelon,1
+upstream,2021,670,VCT,Saint Vincent and the Grenadines,1
+upstream,2021,674,SMR,San Marino,1
+upstream,2021,678,STP,Sao Tome and Principe,1
+upstream,2021,682,SAU,Saudi Arabia,3
+upstream,2021,686,SEN,Senegal,1
+upstream,2021,688,SRB,Serbia,5
+upstream,2021,690,SYC,Seychelles,1
+upstream,2021,694,SLE,Sierra Leone,1
+upstream,2021,699,IND,India,12
+upstream,2021,702,SGP,Singapore,1
+upstream,2021,703,SVK,Slovakia,5
+upstream,2021,704,VNM,Viet Nam,1
+upstream,2021,705,SVN,Slovenia,3
+upstream,2021,706,SOM,Somalia,1
+upstream,2021,710,ZAF,South Africa,5
+upstream,2021,716,ZWE,Zimbabwe,7
+upstream,2021,724,ESP,Spain,89
+upstream,2021,729,SDN,Sudan,1
+upstream,2021,732,ESH,Western Sahara,1
+upstream,2021,740,SUR,Suriname,1
+upstream,2021,748,SWZ,Eswatini,1
+upstream,2021,752,SWE,Sweden,4
+upstream,2021,757,CHE,Switzerland,23
+upstream,2021,760,SYR,Syria,1
+upstream,2021,762,TJK,Tajikistan,1
+upstream,2021,764,THA,Thailand,2
+upstream,2021,768,TGO,Togo,1
+upstream,2021,780,TTO,Trinidad and Tobago,2
+upstream,2021,784,ARE,United Arab Emirates,7
+upstream,2021,788,TUN,Tunisia,4
+upstream,2021,792,TUR,Türkiye,7
+upstream,2021,795,TKM,Turkmenistan,1
+upstream,2021,800,UGA,Uganda,1
+upstream,2021,804,UKR,Ukraine,3
+upstream,2021,807,MKD,North Macedonia,1
+upstream,2021,818,EGY,Egypt,2
+upstream,2021,826,GBR,United Kingdom,5
+upstream,2021,834,TZA,United Rep. of Tanzania,1
+upstream,2021,842,USA,USA,32
+upstream,2021,854,BFA,Burkina Faso,1
+upstream,2021,858,URY,Uruguay,1
+upstream,2021,860,UZB,Uzbekistan,2
+upstream,2021,862,VEN,Venezuela,1
+upstream,2021,876,WLF,Wallis and Futuna Isds,1
+upstream,2021,882,WSM,Samoa,1
+upstream,2021,887,YEM,Yemen,1
+upstream,2021,894,ZMB,Zambia,1
+upstream,2025,4,AFG,Afghanistan,1
+upstream,2025,8,ALB,Albania,1
+upstream,2025,10,ATA,Antarctica,1
+upstream,2025,12,DZA,Algeria,2
+upstream,2025,20,AND,Andorra,1
+upstream,2025,24,AGO,Angola,1
+upstream,2025,28,ATG,Antigua and Barbuda,1
+upstream,2025,31,AZE,Azerbaijan,1
+upstream,2025,32,ARG,Argentina,3
+upstream,2025,36,AUS,Australia,58
+upstream,2025,40,AUT,Austria,1
+upstream,2025,44,BHS,Bahamas,1
+upstream,2025,48,BHR,Bahrain,1
+upstream,2025,50,BGD,Bangladesh,1
+upstream,2025,51,ARM,Armenia,1
+upstream,2025,52,BRB,Barbados,1
+upstream,2025,56,BEL,Belgium,4
+upstream,2025,60,BMU,Bermuda,1
+upstream,2025,64,BTN,Bhutan,1
+upstream,2025,68,BOL,Bolivia (Plurinational State of),1
+upstream,2025,70,BIH,Bosnia Herzegovina,1
+upstream,2025,72,BWA,Botswana,1
+upstream,2025,76,BRA,Brazil,6
+upstream,2025,84,BLZ,Belize,1
+upstream,2025,90,SLB,Solomon Isds,1
+upstream,2025,92,VGB,Br. Virgin Isds,1
+upstream,2025,96,BRN,Brunei Darussalam,1
+upstream,2025,100,BGR,Bulgaria,1
+upstream,2025,104,MMR,Myanmar,1
+upstream,2025,108,BDI,Burundi,1
+upstream,2025,112,BLR,Belarus,1
+upstream,2025,116,KHM,Cambodia,1
+upstream,2025,120,CMR,Cameroon,1
+upstream,2025,124,CAN,Canada,131
+upstream,2025,132,CPV,Cabo Verde,1
+upstream,2025,136,CYM,Cayman Isds,1
+upstream,2025,140,CAF,Central African Rep.,1
+upstream,2025,144,LKA,Sri Lanka,1
+upstream,2025,148,TCD,Chad,1
+upstream,2025,152,CHL,Chile,2
+upstream,2025,156,CHN,China,47
+upstream,2025,170,COL,Colombia,2
+upstream,2025,174,COM,Comoros,1
+upstream,2025,178,COG,Congo,1
+upstream,2025,180,COD,Dem. Rep. of the Congo,1
+upstream,2025,184,COK,Cook Isds,1
+upstream,2025,188,CRI,Costa Rica,1
+upstream,2025,191,HRV,Croatia,1
+upstream,2025,192,CUB,Cuba,1
+upstream,2025,196,CYP,Cyprus,1
+upstream,2025,203,CZE,Czechia,1
+upstream,2025,204,BEN,Benin,1
+upstream,2025,208,DNK,Denmark,3
+upstream,2025,212,DMA,Dominica,1
+upstream,2025,214,DOM,Dominican Rep.,1
+upstream,2025,218,ECU,Ecuador,1
+upstream,2025,222,SLV,El Salvador,1
+upstream,2025,226,GNQ,Equatorial Guinea,1
+upstream,2025,231,ETH,Ethiopia,1
+upstream,2025,232,ERI,Eritrea,1
+upstream,2025,233,EST,Estonia,1
+upstream,2025,234,FRO,Faroe Isds,1
+upstream,2025,242,FJI,Fiji,2
+upstream,2025,246,FIN,Finland,2
+upstream,2025,251,FRA,France,19
+upstream,2025,258,PYF,French Polynesia,1
+upstream,2025,262,DJI,Djibouti,1
+upstream,2025,266,GAB,Gabon,1
+upstream,2025,268,GEO,Georgia,1
+upstream,2025,270,GMB,Gambia,1
+upstream,2025,275,PSE,State of Palestine,1
+upstream,2025,276,DEU,Germany,82
+upstream,2025,288,GHA,Ghana,2
+upstream,2025,292,GIB,Gibraltar,1
+upstream,2025,300,GRC,Greece,2
+upstream,2025,304,GRL,Greenland,1
+upstream,2025,308,GRD,Grenada,1
+upstream,2025,316,GUM,Guam,1
+upstream,2025,320,GTM,Guatemala,4
+upstream,2025,324,GIN,Guinea,1
+upstream,2025,328,GUY,Guyana,1
+upstream,2025,332,HTI,Haiti,1
+upstream,2025,340,HND,Honduras,1
+upstream,2025,344,HKG,"China, Hong Kong SAR",1
+upstream,2025,348,HUN,Hungary,2
+upstream,2025,352,ISL,Iceland,1
+upstream,2025,360,IDN,Indonesia,2
+upstream,2025,364,IRN,Iran,1
+upstream,2025,368,IRQ,Iraq,1
+upstream,2025,372,IRL,Ireland,1
+upstream,2025,376,ISR,Israel,1
+upstream,2025,380,ITA,Italy,7
+upstream,2025,384,CIV,Côte d'Ivoire,1
+upstream,2025,388,JAM,Jamaica,1
+upstream,2025,392,JPN,Japan,3
+upstream,2025,398,KAZ,Kazakhstan,1
+upstream,2025,400,JOR,Jordan,1
+upstream,2025,404,KEN,Kenya,4
+upstream,2025,408,PRK,Dem. People's Rep. of Korea,1
+upstream,2025,410,KOR,Rep. of Korea,3
+upstream,2025,414,KWT,Kuwait,1
+upstream,2025,417,KGZ,Kyrgyzstan,1
+upstream,2025,418,LAO,Lao People's Dem. Rep.,1
+upstream,2025,422,LBN,Lebanon,1
+upstream,2025,426,LSO,Lesotho,1
+upstream,2025,428,LVA,Latvia,1
+upstream,2025,430,LBR,Liberia,1
+upstream,2025,434,LBY,Libya,1
+upstream,2025,440,LTU,Lithuania,1
+upstream,2025,442,LUX,Luxembourg,1
+upstream,2025,446,MAC,"China, Macao SAR",1
+upstream,2025,450,MDG,Madagascar,1
+upstream,2025,454,MWI,Malawi,1
+upstream,2025,458,MYS,Malaysia,7
+upstream,2025,462,MDV,Maldives,1
+upstream,2025,466,MLI,Mali,1
+upstream,2025,470,MLT,Malta,1
+upstream,2025,478,MRT,Mauritania,1
+upstream,2025,480,MUS,Mauritius,1
+upstream,2025,484,MEX,Mexico,1
+upstream,2025,490,S19,"Other Asia, nes",2
+upstream,2025,496,MNG,Mongolia,1
+upstream,2025,498,MDA,Rep. of Moldova,1
+upstream,2025,499,MNE,Montenegro,1
+upstream,2025,504,MAR,Morocco,2
+upstream,2025,508,MOZ,Mozambique,1
+upstream,2025,512,OMN,Oman,2
+upstream,2025,516,NAM,Namibia,1
+upstream,2025,524,NPL,Nepal,1
+upstream,2025,528,NLD,Netherlands,93
+upstream,2025,531,CUW,Curaçao,1
+upstream,2025,533,ABW,Aruba,1
+upstream,2025,534,SXM,Sint Maarten,1
+upstream,2025,540,NCL,New Caledonia,1
+upstream,2025,548,VUT,Vanuatu,1
+upstream,2025,554,NZL,New Zealand,2
+upstream,2025,558,NIC,Nicaragua,1
+upstream,2025,562,NER,Niger,1
+upstream,2025,566,NGA,Nigeria,1
+upstream,2025,579,NOR,Norway,1
+upstream,2025,583,FSM,FS Micronesia,1
+upstream,2025,584,MHL,Marshall Isds,1
+upstream,2025,585,PLW,Palau,1
+upstream,2025,586,PAK,Pakistan,1
+upstream,2025,591,PAN,Panama,1
+upstream,2025,598,PNG,Papua New Guinea,1
+upstream,2025,600,PRY,Paraguay,1
+upstream,2025,604,PER,Peru,1
+upstream,2025,608,PHL,Philippines,1
+upstream,2025,612,PCN,Pitcairn,1
+upstream,2025,616,POL,Poland,2
+upstream,2025,620,PRT,Portugal,4
+upstream,2025,624,GNB,Guinea-Bissau,1
+upstream,2025,626,TLS,Timor-Leste,1
+upstream,2025,634,QAT,Qatar,1
+upstream,2025,642,ROU,Romania,1
+upstream,2025,643,RUS,Russian Federation,9
+upstream,2025,646,RWA,Rwanda,1
+upstream,2025,652,BLM,Saint Barthélemy,1
+upstream,2025,659,KNA,Saint Kitts and Nevis,1
+upstream,2025,660,AIA,Anguilla,1
+upstream,2025,662,LCA,Saint Lucia,1
+upstream,2025,666,SPM,Saint Pierre and Miquelon,1
+upstream,2025,670,VCT,Saint Vincent and the Grenadines,1
+upstream,2025,674,SMR,San Marino,1
+upstream,2025,678,STP,Sao Tome and Principe,1
+upstream,2025,682,SAU,Saudi Arabia,1
+upstream,2025,686,SEN,Senegal,1
+upstream,2025,688,SRB,Serbia,3
+upstream,2025,690,SYC,Seychelles,1
+upstream,2025,694,SLE,Sierra Leone,1
+upstream,2025,699,IND,India,12
+upstream,2025,702,SGP,Singapore,1
+upstream,2025,703,SVK,Slovakia,6
+upstream,2025,704,VNM,Viet Nam,1
+upstream,2025,705,SVN,Slovenia,8
+upstream,2025,706,SOM,Somalia,1
+upstream,2025,710,ZAF,South Africa,5
+upstream,2025,716,ZWE,Zimbabwe,4
+upstream,2025,724,ESP,Spain,30
+upstream,2025,728,SSD,South Sudan,1
+upstream,2025,729,SDN,Sudan,1
+upstream,2025,740,SUR,Suriname,1
+upstream,2025,748,SWZ,Eswatini,1
+upstream,2025,752,SWE,Sweden,5
+upstream,2025,757,CHE,Switzerland,20
+upstream,2025,760,SYR,Syria,1
+upstream,2025,762,TJK,Tajikistan,1
+upstream,2025,764,THA,Thailand,3
+upstream,2025,768,TGO,Togo,1
+upstream,2025,776,TON,Tonga,1
+upstream,2025,780,TTO,Trinidad and Tobago,1
+upstream,2025,784,ARE,United Arab Emirates,16
+upstream,2025,788,TUN,Tunisia,1
+upstream,2025,792,TUR,Türkiye,17
+upstream,2025,795,TKM,Turkmenistan,1
+upstream,2025,796,TCA,Turks and Caicos Isds,1
+upstream,2025,800,UGA,Uganda,1
+upstream,2025,804,UKR,Ukraine,1
+upstream,2025,807,MKD,North Macedonia,4
+upstream,2025,818,EGY,Egypt,1
+upstream,2025,826,GBR,United Kingdom,6
+upstream,2025,834,TZA,United Rep. of Tanzania,1
+upstream,2025,842,USA,USA,128
+upstream,2025,854,BFA,Burkina Faso,1
+upstream,2025,858,URY,Uruguay,1
+upstream,2025,860,UZB,Uzbekistan,1
+upstream,2025,862,VEN,Venezuela,1
+upstream,2025,876,WLF,Wallis and Futuna Isds,1
+upstream,2025,882,WSM,Samoa,1
+upstream,2025,887,YEM,Yemen,1
+upstream,2025,894,ZMB,Zambia,1
+midstream,2015,4,AFG,Afghanistan,1
+midstream,2015,8,ALB,Albania,1
+midstream,2015,12,DZA,Algeria,1
+midstream,2015,20,AND,Andorra,1
+midstream,2015,24,AGO,Angola,1
+midstream,2015,28,ATG,Antigua and Barbuda,1
+midstream,2015,31,AZE,Azerbaijan,1
+midstream,2015,32,ARG,Argentina,1
+midstream,2015,36,AUS,Australia,11
+midstream,2015,40,AUT,Austria,2
+midstream,2015,44,BHS,Bahamas,1
+midstream,2015,48,BHR,Bahrain,1
+midstream,2015,50,BGD,Bangladesh,1
+midstream,2015,51,ARM,Armenia,1
+midstream,2015,52,BRB,Barbados,1
+midstream,2015,56,BEL,Belgium,5
+midstream,2015,60,BMU,Bermuda,1
+midstream,2015,64,BTN,Bhutan,1
+midstream,2015,68,BOL,Bolivia (Plurinational State of),1
+midstream,2015,70,BIH,Bosnia Herzegovina,1
+midstream,2015,72,BWA,Botswana,1
+midstream,2015,76,BRA,Brazil,1
+midstream,2015,84,BLZ,Belize,1
+midstream,2015,90,SLB,Solomon Isds,1
+midstream,2015,92,VGB,Br. Virgin Isds,1
+midstream,2015,96,BRN,Brunei Darussalam,1
+midstream,2015,100,BGR,Bulgaria,2
+midstream,2015,104,MMR,Myanmar,1
+midstream,2015,108,BDI,Burundi,1
+midstream,2015,112,BLR,Belarus,3
+midstream,2015,116,KHM,Cambodia,1
+midstream,2015,120,CMR,Cameroon,2
+midstream,2015,124,CAN,Canada,10
+midstream,2015,132,CPV,Cabo Verde,1
+midstream,2015,140,CAF,Central African Rep.,1
+midstream,2015,144,LKA,Sri Lanka,1
+midstream,2015,152,CHL,Chile,1
+midstream,2015,156,CHN,China,199
+midstream,2015,162,CXR,Christmas Isds,1
+midstream,2015,170,COL,Colombia,3
+midstream,2015,174,COM,Comoros,1
+midstream,2015,178,COG,Congo,4
+midstream,2015,180,COD,Dem. Rep. of the Congo,1
+midstream,2015,184,COK,Cook Isds,1
+midstream,2015,188,CRI,Costa Rica,1
+midstream,2015,191,HRV,Croatia,1
+midstream,2015,192,CUB,Cuba,1
+midstream,2015,196,CYP,Cyprus,1
+midstream,2015,203,CZE,Czechia,1
+midstream,2015,204,BEN,Benin,1
+midstream,2015,208,DNK,Denmark,3
+midstream,2015,214,DOM,Dominican Rep.,2
+midstream,2015,218,ECU,Ecuador,1
+midstream,2015,222,SLV,El Salvador,1
+midstream,2015,226,GNQ,Equatorial Guinea,1
+midstream,2015,231,ETH,Ethiopia,1
+midstream,2015,232,ERI,Eritrea,1
+midstream,2015,233,EST,Estonia,1
+midstream,2015,234,FRO,Faroe Isds,1
+midstream,2015,242,FJI,Fiji,5
+midstream,2015,246,FIN,Finland,1
+midstream,2015,251,FRA,France,9
+midstream,2015,258,PYF,French Polynesia,1
+midstream,2015,260,ATF,Fr. South Antarctic Terr.,1
+midstream,2015,262,DJI,Djibouti,1
+midstream,2015,266,GAB,Gabon,1
+midstream,2015,268,GEO,Georgia,1
+midstream,2015,270,GMB,Gambia,1
+midstream,2015,275,PSE,State of Palestine,1
+midstream,2015,276,DEU,Germany,188
+midstream,2015,288,GHA,Ghana,1
+midstream,2015,292,GIB,Gibraltar,1
+midstream,2015,296,KIR,Kiribati,1
+midstream,2015,300,GRC,Greece,2
+midstream,2015,304,GRL,Greenland,1
+midstream,2015,308,GRD,Grenada,1
+midstream,2015,320,GTM,Guatemala,3
+midstream,2015,324,GIN,Guinea,1
+midstream,2015,328,GUY,Guyana,1
+midstream,2015,332,HTI,Haiti,1
+midstream,2015,340,HND,Honduras,1
+midstream,2015,344,HKG,"China, Hong Kong SAR",1
+midstream,2015,348,HUN,Hungary,1
+midstream,2015,352,ISL,Iceland,1
+midstream,2015,360,IDN,Indonesia,2
+midstream,2015,364,IRN,Iran,1
+midstream,2015,368,IRQ,Iraq,1
+midstream,2015,372,IRL,Ireland,10
+midstream,2015,376,ISR,Israel,6
+midstream,2015,380,ITA,Italy,14
+midstream,2015,384,CIV,Côte d'Ivoire,1
+midstream,2015,388,JAM,Jamaica,1
+midstream,2015,392,JPN,Japan,12
+midstream,2015,398,KAZ,Kazakhstan,2
+midstream,2015,400,JOR,Jordan,2
+midstream,2015,404,KEN,Kenya,5
+midstream,2015,408,PRK,Dem. People's Rep. of Korea,1
+midstream,2015,410,KOR,Rep. of Korea,4
+midstream,2015,414,KWT,Kuwait,1
+midstream,2015,417,KGZ,Kyrgyzstan,1
+midstream,2015,418,LAO,Lao People's Dem. Rep.,1
+midstream,2015,422,LBN,Lebanon,1
+midstream,2015,426,LSO,Lesotho,1
+midstream,2015,428,LVA,Latvia,1
+midstream,2015,430,LBR,Liberia,1
+midstream,2015,434,LBY,Libya,1
+midstream,2015,440,LTU,Lithuania,3
+midstream,2015,442,LUX,Luxembourg,1
+midstream,2015,446,MAC,"China, Macao SAR",1
+midstream,2015,450,MDG,Madagascar,1
+midstream,2015,454,MWI,Malawi,1
+midstream,2015,458,MYS,Malaysia,2
+midstream,2015,462,MDV,Maldives,1
+midstream,2015,466,MLI,Mali,1
+midstream,2015,470,MLT,Malta,1
+midstream,2015,478,MRT,Mauritania,1
+midstream,2015,480,MUS,Mauritius,2
+midstream,2015,484,MEX,Mexico,1
+midstream,2015,490,S19,"Other Asia, nes",1
+midstream,2015,496,MNG,Mongolia,1
+midstream,2015,498,MDA,Rep. of Moldova,1
+midstream,2015,499,MNE,Montenegro,1
+midstream,2015,504,MAR,Morocco,2
+midstream,2015,508,MOZ,Mozambique,1
+midstream,2015,512,OMN,Oman,1
+midstream,2015,516,NAM,Namibia,2
+midstream,2015,524,NPL,Nepal,1
+midstream,2015,528,NLD,Netherlands,17
+midstream,2015,531,CUW,Curaçao,1
+midstream,2015,533,ABW,Aruba,1
+midstream,2015,534,SXM,Sint Maarten,1
+midstream,2015,535,BES,Bonaire,1
+midstream,2015,540,NCL,New Caledonia,1
+midstream,2015,548,VUT,Vanuatu,1
+midstream,2015,554,NZL,New Zealand,6
+midstream,2015,558,NIC,Nicaragua,1
+midstream,2015,562,NER,Niger,1
+midstream,2015,566,NGA,Nigeria,2
+midstream,2015,579,NOR,Norway,1
+midstream,2015,585,PLW,Palau,1
+midstream,2015,586,PAK,Pakistan,1
+midstream,2015,591,PAN,Panama,1
+midstream,2015,598,PNG,Papua New Guinea,1
+midstream,2015,600,PRY,Paraguay,1
+midstream,2015,604,PER,Peru,1
+midstream,2015,608,PHL,Philippines,1
+midstream,2015,616,POL,Poland,2
+midstream,2015,620,PRT,Portugal,3
+midstream,2015,624,GNB,Guinea-Bissau,1
+midstream,2015,626,TLS,Timor-Leste,1
+midstream,2015,634,QAT,Qatar,1
+midstream,2015,642,ROU,Romania,1
+midstream,2015,643,RUS,Russian Federation,5
+midstream,2015,646,RWA,Rwanda,1
+midstream,2015,654,SHN,Saint Helena,1
+midstream,2015,659,KNA,Saint Kitts and Nevis,1
+midstream,2015,662,LCA,Saint Lucia,1
+midstream,2015,666,SPM,Saint Pierre and Miquelon,1
+midstream,2015,670,VCT,Saint Vincent and the Grenadines,1
+midstream,2015,674,SMR,San Marino,1
+midstream,2015,678,STP,Sao Tome and Principe,1
+midstream,2015,682,SAU,Saudi Arabia,6
+midstream,2015,686,SEN,Senegal,1
+midstream,2015,688,SRB,Serbia,1
+midstream,2015,690,SYC,Seychelles,1
+midstream,2015,694,SLE,Sierra Leone,1
+midstream,2015,699,IND,India,18
+midstream,2015,702,SGP,Singapore,3
+midstream,2015,703,SVK,Slovakia,1
+midstream,2015,704,VNM,Viet Nam,1
+midstream,2015,705,SVN,Slovenia,3
+midstream,2015,706,SOM,Somalia,1
+midstream,2015,710,ZAF,South Africa,18
+midstream,2015,716,ZWE,Zimbabwe,1
+midstream,2015,724,ESP,Spain,9
+midstream,2015,728,SSD,South Sudan,1
+midstream,2015,729,SDN,Sudan,1
+midstream,2015,740,SUR,Suriname,1
+midstream,2015,748,SWZ,Eswatini,1
+midstream,2015,752,SWE,Sweden,3
+midstream,2015,757,CHE,Switzerland,1
+midstream,2015,760,SYR,Syria,1
+midstream,2015,762,TJK,Tajikistan,1
+midstream,2015,764,THA,Thailand,3
+midstream,2015,768,TGO,Togo,1
+midstream,2015,776,TON,Tonga,1
+midstream,2015,780,TTO,Trinidad and Tobago,2
+midstream,2015,784,ARE,United Arab Emirates,9
+midstream,2015,788,TUN,Tunisia,1
+midstream,2015,792,TUR,Türkiye,5
+midstream,2015,795,TKM,Turkmenistan,1
+midstream,2015,798,TUV,Tuvalu,1
+midstream,2015,800,UGA,Uganda,3
+midstream,2015,804,UKR,Ukraine,1
+midstream,2015,807,MKD,North Macedonia,1
+midstream,2015,818,EGY,Egypt,2
+midstream,2015,826,GBR,United Kingdom,18
+midstream,2015,834,TZA,United Rep. of Tanzania,1
+midstream,2015,842,USA,USA,168
+midstream,2015,854,BFA,Burkina Faso,1
+midstream,2015,858,URY,Uruguay,1
+midstream,2015,860,UZB,Uzbekistan,1
+midstream,2015,862,VEN,Venezuela,1
+midstream,2015,882,WSM,Samoa,1
+midstream,2015,887,YEM,Yemen,1
+midstream,2015,894,ZMB,Zambia,1
+midstream,2018,4,AFG,Afghanistan,1
+midstream,2018,8,ALB,Albania,1
+midstream,2018,12,DZA,Algeria,1
+midstream,2018,20,AND,Andorra,1
+midstream,2018,24,AGO,Angola,1
+midstream,2018,28,ATG,Antigua and Barbuda,1
+midstream,2018,31,AZE,Azerbaijan,1
+midstream,2018,32,ARG,Argentina,3
+midstream,2018,36,AUS,Australia,11
+midstream,2018,40,AUT,Austria,1
+midstream,2018,44,BHS,Bahamas,1
+midstream,2018,48,BHR,Bahrain,1
+midstream,2018,50,BGD,Bangladesh,1
+midstream,2018,51,ARM,Armenia,1
+midstream,2018,52,BRB,Barbados,2
+midstream,2018,56,BEL,Belgium,21
+midstream,2018,60,BMU,Bermuda,1
+midstream,2018,64,BTN,Bhutan,1
+midstream,2018,68,BOL,Bolivia (Plurinational State of),1
+midstream,2018,70,BIH,Bosnia Herzegovina,2
+midstream,2018,72,BWA,Botswana,1
+midstream,2018,76,BRA,Brazil,1
+midstream,2018,84,BLZ,Belize,1
+midstream,2018,86,IOT,Br. Indian Ocean Terr.,1
+midstream,2018,90,SLB,Solomon Isds,1
+midstream,2018,96,BRN,Brunei Darussalam,1
+midstream,2018,100,BGR,Bulgaria,4
+midstream,2018,104,MMR,Myanmar,1
+midstream,2018,108,BDI,Burundi,1
+midstream,2018,112,BLR,Belarus,1
+midstream,2018,116,KHM,Cambodia,1
+midstream,2018,120,CMR,Cameroon,1
+midstream,2018,124,CAN,Canada,16
+midstream,2018,132,CPV,Cabo Verde,1
+midstream,2018,136,CYM,Cayman Isds,1
+midstream,2018,140,CAF,Central African Rep.,1
+midstream,2018,144,LKA,Sri Lanka,1
+midstream,2018,152,CHL,Chile,196
+midstream,2018,156,CHN,China,195
+midstream,2018,170,COL,Colombia,4
+midstream,2018,174,COM,Comoros,1
+midstream,2018,178,COG,Congo,1
+midstream,2018,180,COD,Dem. Rep. of the Congo,1
+midstream,2018,188,CRI,Costa Rica,1
+midstream,2018,191,HRV,Croatia,1
+midstream,2018,192,CUB,Cuba,1
+midstream,2018,196,CYP,Cyprus,1
+midstream,2018,203,CZE,Czechia,1
+midstream,2018,204,BEN,Benin,1
+midstream,2018,208,DNK,Denmark,3
+midstream,2018,212,DMA,Dominica,1
+midstream,2018,214,DOM,Dominican Rep.,2
+midstream,2018,218,ECU,Ecuador,1
+midstream,2018,222,SLV,El Salvador,2
+midstream,2018,226,GNQ,Equatorial Guinea,1
+midstream,2018,231,ETH,Ethiopia,1
+midstream,2018,232,ERI,Eritrea,1
+midstream,2018,233,EST,Estonia,1
+midstream,2018,234,FRO,Faroe Isds,1
+midstream,2018,242,FJI,Fiji,1
+midstream,2018,246,FIN,Finland,1
+midstream,2018,251,FRA,France,7
+midstream,2018,258,PYF,French Polynesia,1
+midstream,2018,262,DJI,Djibouti,1
+midstream,2018,266,GAB,Gabon,1
+midstream,2018,268,GEO,Georgia,1
+midstream,2018,270,GMB,Gambia,1
+midstream,2018,275,PSE,State of Palestine,1
+midstream,2018,276,DEU,Germany,120
+midstream,2018,288,GHA,Ghana,1
+midstream,2018,292,GIB,Gibraltar,1
+midstream,2018,296,KIR,Kiribati,1
+midstream,2018,300,GRC,Greece,3
+midstream,2018,304,GRL,Greenland,1
+midstream,2018,308,GRD,Grenada,1
+midstream,2018,320,GTM,Guatemala,3
+midstream,2018,324,GIN,Guinea,1
+midstream,2018,328,GUY,Guyana,1
+midstream,2018,332,HTI,Haiti,1
+midstream,2018,340,HND,Honduras,1
+midstream,2018,344,HKG,"China, Hong Kong SAR",1
+midstream,2018,348,HUN,Hungary,1
+midstream,2018,352,ISL,Iceland,1
+midstream,2018,360,IDN,Indonesia,2
+midstream,2018,364,IRN,Iran,2
+midstream,2018,368,IRQ,Iraq,1
+midstream,2018,372,IRL,Ireland,1
+midstream,2018,376,ISR,Israel,3
+midstream,2018,380,ITA,Italy,10
+midstream,2018,384,CIV,Côte d'Ivoire,2
+midstream,2018,388,JAM,Jamaica,1
+midstream,2018,392,JPN,Japan,19
+midstream,2018,398,KAZ,Kazakhstan,1
+midstream,2018,400,JOR,Jordan,1
+midstream,2018,404,KEN,Kenya,4
+midstream,2018,408,PRK,Dem. People's Rep. of Korea,1
+midstream,2018,410,KOR,Rep. of Korea,6
+midstream,2018,414,KWT,Kuwait,3
+midstream,2018,417,KGZ,Kyrgyzstan,1
+midstream,2018,418,LAO,Lao People's Dem. Rep.,1
+midstream,2018,422,LBN,Lebanon,1
+midstream,2018,426,LSO,Lesotho,1
+midstream,2018,428,LVA,Latvia,1
+midstream,2018,430,LBR,Liberia,1
+midstream,2018,434,LBY,Libya,1
+midstream,2018,440,LTU,Lithuania,1
+midstream,2018,442,LUX,Luxembourg,1
+midstream,2018,446,MAC,"China, Macao SAR",1
+midstream,2018,450,MDG,Madagascar,2
+midstream,2018,454,MWI,Malawi,1
+midstream,2018,458,MYS,Malaysia,2
+midstream,2018,462,MDV,Maldives,1
+midstream,2018,466,MLI,Mali,1
+midstream,2018,470,MLT,Malta,1
+midstream,2018,478,MRT,Mauritania,1
+midstream,2018,480,MUS,Mauritius,1
+midstream,2018,484,MEX,Mexico,2
+midstream,2018,490,S19,"Other Asia, nes",2
+midstream,2018,496,MNG,Mongolia,1
+midstream,2018,498,MDA,Rep. of Moldova,1
+midstream,2018,499,MNE,Montenegro,1
+midstream,2018,500,MSR,Montserrat,1
+midstream,2018,504,MAR,Morocco,1
+midstream,2018,508,MOZ,Mozambique,1
+midstream,2018,512,OMN,Oman,1
+midstream,2018,516,NAM,Namibia,2
+midstream,2018,524,NPL,Nepal,1
+midstream,2018,528,NLD,Netherlands,17
+midstream,2018,531,CUW,Curaçao,1
+midstream,2018,533,ABW,Aruba,1
+midstream,2018,540,NCL,New Caledonia,1
+midstream,2018,548,VUT,Vanuatu,1
+midstream,2018,554,NZL,New Zealand,4
+midstream,2018,558,NIC,Nicaragua,1
+midstream,2018,562,NER,Niger,1
+midstream,2018,566,NGA,Nigeria,1
+midstream,2018,579,NOR,Norway,1
+midstream,2018,584,MHL,Marshall Isds,1
+midstream,2018,585,PLW,Palau,1
+midstream,2018,586,PAK,Pakistan,2
+midstream,2018,591,PAN,Panama,2
+midstream,2018,598,PNG,Papua New Guinea,1
+midstream,2018,600,PRY,Paraguay,1
+midstream,2018,604,PER,Peru,1
+midstream,2018,608,PHL,Philippines,1
+midstream,2018,616,POL,Poland,3
+midstream,2018,620,PRT,Portugal,4
+midstream,2018,626,TLS,Timor-Leste,1
+midstream,2018,634,QAT,Qatar,2
+midstream,2018,642,ROU,Romania,1
+midstream,2018,643,RUS,Russian Federation,5
+midstream,2018,646,RWA,Rwanda,1
+midstream,2018,652,BLM,Saint Barthélemy,1
+midstream,2018,662,LCA,Saint Lucia,1
+midstream,2018,670,VCT,Saint Vincent and the Grenadines,1
+midstream,2018,674,SMR,San Marino,1
+midstream,2018,678,STP,Sao Tome and Principe,1
+midstream,2018,682,SAU,Saudi Arabia,3
+midstream,2018,686,SEN,Senegal,1
+midstream,2018,688,SRB,Serbia,2
+midstream,2018,690,SYC,Seychelles,1
+midstream,2018,694,SLE,Sierra Leone,1
+midstream,2018,699,IND,India,29
+midstream,2018,702,SGP,Singapore,9
+midstream,2018,703,SVK,Slovakia,1
+midstream,2018,704,VNM,Viet Nam,1
+midstream,2018,705,SVN,Slovenia,1
+midstream,2018,706,SOM,Somalia,1
+midstream,2018,710,ZAF,South Africa,20
+midstream,2018,716,ZWE,Zimbabwe,1
+midstream,2018,724,ESP,Spain,16
+midstream,2018,729,SDN,Sudan,1
+midstream,2018,740,SUR,Suriname,1
+midstream,2018,748,SWZ,Eswatini,1
+midstream,2018,752,SWE,Sweden,7
+midstream,2018,757,CHE,Switzerland,3
+midstream,2018,760,SYR,Syria,1
+midstream,2018,762,TJK,Tajikistan,1
+midstream,2018,764,THA,Thailand,4
+midstream,2018,768,TGO,Togo,1
+midstream,2018,776,TON,Tonga,1
+midstream,2018,780,TTO,Trinidad and Tobago,1
+midstream,2018,784,ARE,United Arab Emirates,5
+midstream,2018,788,TUN,Tunisia,1
+midstream,2018,792,TUR,Türkiye,8
+midstream,2018,795,TKM,Turkmenistan,1
+midstream,2018,800,UGA,Uganda,1
+midstream,2018,804,UKR,Ukraine,1
+midstream,2018,807,MKD,North Macedonia,1
+midstream,2018,818,EGY,Egypt,3
+midstream,2018,826,GBR,United Kingdom,8
+midstream,2018,834,TZA,United Rep. of Tanzania,1
+midstream,2018,842,USA,USA,92
+midstream,2018,854,BFA,Burkina Faso,1
+midstream,2018,858,URY,Uruguay,1
+midstream,2018,860,UZB,Uzbekistan,1
+midstream,2018,862,VEN,Venezuela,1
+midstream,2018,882,WSM,Samoa,1
+midstream,2018,887,YEM,Yemen,1
+midstream,2018,894,ZMB,Zambia,1
+midstream,2021,4,AFG,Afghanistan,1
+midstream,2021,8,ALB,Albania,1
+midstream,2021,12,DZA,Algeria,1
+midstream,2021,16,ASM,American Samoa,1
+midstream,2021,20,AND,Andorra,1
+midstream,2021,24,AGO,Angola,1
+midstream,2021,28,ATG,Antigua and Barbuda,1
+midstream,2021,31,AZE,Azerbaijan,1
+midstream,2021,32,ARG,Argentina,3
+midstream,2021,36,AUS,Australia,10
+midstream,2021,40,AUT,Austria,2
+midstream,2021,44,BHS,Bahamas,1
+midstream,2021,48,BHR,Bahrain,1
+midstream,2021,50,BGD,Bangladesh,1
+midstream,2021,51,ARM,Armenia,1
+midstream,2021,52,BRB,Barbados,2
+midstream,2021,56,BEL,Belgium,7
+midstream,2021,60,BMU,Bermuda,1
+midstream,2021,64,BTN,Bhutan,1
+midstream,2021,68,BOL,Bolivia (Plurinational State of),1
+midstream,2021,70,BIH,Bosnia Herzegovina,1
+midstream,2021,72,BWA,Botswana,1
+midstream,2021,76,BRA,Brazil,2
+midstream,2021,84,BLZ,Belize,1
+midstream,2021,90,SLB,Solomon Isds,1
+midstream,2021,96,BRN,Brunei Darussalam,2
+midstream,2021,100,BGR,Bulgaria,1
+midstream,2021,104,MMR,Myanmar,1
+midstream,2021,108,BDI,Burundi,1
+midstream,2021,112,BLR,Belarus,3
+midstream,2021,116,KHM,Cambodia,1
+midstream,2021,120,CMR,Cameroon,1
+midstream,2021,124,CAN,Canada,3
+midstream,2021,132,CPV,Cabo Verde,1
+midstream,2021,136,CYM,Cayman Isds,1
+midstream,2021,140,CAF,Central African Rep.,1
+midstream,2021,144,LKA,Sri Lanka,1
+midstream,2021,148,TCD,Chad,1
+midstream,2021,152,CHL,Chile,198
+midstream,2021,156,CHN,China,197
+midstream,2021,166,CCK,Cocos Isds,1
+midstream,2021,170,COL,Colombia,7
+midstream,2021,174,COM,Comoros,1
+midstream,2021,178,COG,Congo,1
+midstream,2021,180,COD,Dem. Rep. of the Congo,1
+midstream,2021,184,COK,Cook Isds,1
+midstream,2021,188,CRI,Costa Rica,2
+midstream,2021,191,HRV,Croatia,2
+midstream,2021,192,CUB,Cuba,1
+midstream,2021,196,CYP,Cyprus,1
+midstream,2021,203,CZE,Czechia,1
+midstream,2021,204,BEN,Benin,1
+midstream,2021,208,DNK,Denmark,3
+midstream,2021,214,DOM,Dominican Rep.,2
+midstream,2021,218,ECU,Ecuador,1
+midstream,2021,222,SLV,El Salvador,1
+midstream,2021,226,GNQ,Equatorial Guinea,1
+midstream,2021,231,ETH,Ethiopia,1
+midstream,2021,232,ERI,Eritrea,1
+midstream,2021,233,EST,Estonia,1
+midstream,2021,234,FRO,Faroe Isds,1
+midstream,2021,242,FJI,Fiji,1
+midstream,2021,246,FIN,Finland,1
+midstream,2021,251,FRA,France,14
+midstream,2021,258,PYF,French Polynesia,1
+midstream,2021,262,DJI,Djibouti,1
+midstream,2021,266,GAB,Gabon,1
+midstream,2021,268,GEO,Georgia,1
+midstream,2021,270,GMB,Gambia,1
+midstream,2021,275,PSE,State of Palestine,1
+midstream,2021,276,DEU,Germany,197
+midstream,2021,288,GHA,Ghana,1
+midstream,2021,292,GIB,Gibraltar,1
+midstream,2021,296,KIR,Kiribati,1
+midstream,2021,300,GRC,Greece,2
+midstream,2021,304,GRL,Greenland,1
+midstream,2021,308,GRD,Grenada,1
+midstream,2021,320,GTM,Guatemala,1
+midstream,2021,324,GIN,Guinea,1
+midstream,2021,328,GUY,Guyana,1
+midstream,2021,332,HTI,Haiti,1
+midstream,2021,340,HND,Honduras,1
+midstream,2021,344,HKG,"China, Hong Kong SAR",2
+midstream,2021,348,HUN,Hungary,3
+midstream,2021,352,ISL,Iceland,1
+midstream,2021,360,IDN,Indonesia,2
+midstream,2021,364,IRN,Iran,1
+midstream,2021,368,IRQ,Iraq,1
+midstream,2021,372,IRL,Ireland,1
+midstream,2021,376,ISR,Israel,3
+midstream,2021,380,ITA,Italy,8
+midstream,2021,384,CIV,Côte d'Ivoire,1
+midstream,2021,388,JAM,Jamaica,1
+midstream,2021,392,JPN,Japan,12
+midstream,2021,398,KAZ,Kazakhstan,1
+midstream,2021,400,JOR,Jordan,1
+midstream,2021,404,KEN,Kenya,4
+midstream,2021,408,PRK,Dem. People's Rep. of Korea,1
+midstream,2021,410,KOR,Rep. of Korea,5
+midstream,2021,414,KWT,Kuwait,1
+midstream,2021,417,KGZ,Kyrgyzstan,1
+midstream,2021,418,LAO,Lao People's Dem. Rep.,1
+midstream,2021,422,LBN,Lebanon,1
+midstream,2021,426,LSO,Lesotho,1
+midstream,2021,428,LVA,Latvia,1
+midstream,2021,430,LBR,Liberia,1
+midstream,2021,434,LBY,Libya,1
+midstream,2021,440,LTU,Lithuania,1
+midstream,2021,442,LUX,Luxembourg,1
+midstream,2021,446,MAC,"China, Macao SAR",1
+midstream,2021,450,MDG,Madagascar,1
+midstream,2021,454,MWI,Malawi,1
+midstream,2021,458,MYS,Malaysia,1
+midstream,2021,462,MDV,Maldives,1
+midstream,2021,466,MLI,Mali,1
+midstream,2021,470,MLT,Malta,1
+midstream,2021,478,MRT,Mauritania,1
+midstream,2021,480,MUS,Mauritius,2
+midstream,2021,484,MEX,Mexico,2
+midstream,2021,490,S19,"Other Asia, nes",1
+midstream,2021,496,MNG,Mongolia,1
+midstream,2021,498,MDA,Rep. of Moldova,1
+midstream,2021,499,MNE,Montenegro,1
+midstream,2021,500,MSR,Montserrat,1
+midstream,2021,504,MAR,Morocco,3
+midstream,2021,508,MOZ,Mozambique,1
+midstream,2021,512,OMN,Oman,1
+midstream,2021,516,NAM,Namibia,1
+midstream,2021,524,NPL,Nepal,1
+midstream,2021,528,NLD,Netherlands,20
+midstream,2021,531,CUW,Curaçao,1
+midstream,2021,533,ABW,Aruba,1
+midstream,2021,534,SXM,Sint Maarten,1
+midstream,2021,540,NCL,New Caledonia,1
+midstream,2021,548,VUT,Vanuatu,2
+midstream,2021,554,NZL,New Zealand,7
+midstream,2021,558,NIC,Nicaragua,1
+midstream,2021,562,NER,Niger,1
+midstream,2021,566,NGA,Nigeria,1
+midstream,2021,579,NOR,Norway,1
+midstream,2021,584,MHL,Marshall Isds,1
+midstream,2021,586,PAK,Pakistan,1
+midstream,2021,591,PAN,Panama,1
+midstream,2021,598,PNG,Papua New Guinea,1
+midstream,2021,600,PRY,Paraguay,1
+midstream,2021,604,PER,Peru,1
+midstream,2021,608,PHL,Philippines,1
+midstream,2021,616,POL,Poland,2
+midstream,2021,620,PRT,Portugal,4
+midstream,2021,626,TLS,Timor-Leste,1
+midstream,2021,634,QAT,Qatar,1
+midstream,2021,642,ROU,Romania,2
+midstream,2021,643,RUS,Russian Federation,9
+midstream,2021,646,RWA,Rwanda,1
+midstream,2021,652,BLM,Saint Barthélemy,1
+midstream,2021,670,VCT,Saint Vincent and the Grenadines,1
+midstream,2021,678,STP,Sao Tome and Principe,1
+midstream,2021,682,SAU,Saudi Arabia,4
+midstream,2021,686,SEN,Senegal,1
+midstream,2021,688,SRB,Serbia,3
+midstream,2021,690,SYC,Seychelles,1
+midstream,2021,694,SLE,Sierra Leone,1
+midstream,2021,699,IND,India,61
+midstream,2021,702,SGP,Singapore,4
+midstream,2021,703,SVK,Slovakia,1
+midstream,2021,704,VNM,Viet Nam,2
+midstream,2021,705,SVN,Slovenia,1
+midstream,2021,706,SOM,Somalia,1
+midstream,2021,710,ZAF,South Africa,9
+midstream,2021,716,ZWE,Zimbabwe,1
+midstream,2021,724,ESP,Spain,15
+midstream,2021,728,SSD,South Sudan,1
+midstream,2021,729,SDN,Sudan,1
+midstream,2021,740,SUR,Suriname,1
+midstream,2021,748,SWZ,Eswatini,1
+midstream,2021,752,SWE,Sweden,6
+midstream,2021,757,CHE,Switzerland,5
+midstream,2021,760,SYR,Syria,1
+midstream,2021,762,TJK,Tajikistan,1
+midstream,2021,764,THA,Thailand,4
+midstream,2021,768,TGO,Togo,1
+midstream,2021,776,TON,Tonga,1
+midstream,2021,780,TTO,Trinidad and Tobago,4
+midstream,2021,784,ARE,United Arab Emirates,8
+midstream,2021,788,TUN,Tunisia,1
+midstream,2021,792,TUR,Türkiye,8
+midstream,2021,795,TKM,Turkmenistan,1
+midstream,2021,796,TCA,Turks and Caicos Isds,1
+midstream,2021,800,UGA,Uganda,1
+midstream,2021,804,UKR,Ukraine,1
+midstream,2021,807,MKD,North Macedonia,1
+midstream,2021,818,EGY,Egypt,3
+midstream,2021,826,GBR,United Kingdom,6
+midstream,2021,834,TZA,United Rep. of Tanzania,1
+midstream,2021,842,USA,USA,58
+midstream,2021,854,BFA,Burkina Faso,1
+midstream,2021,858,URY,Uruguay,1
+midstream,2021,860,UZB,Uzbekistan,1
+midstream,2021,862,VEN,Venezuela,1
+midstream,2021,882,WSM,Samoa,1
+midstream,2021,887,YEM,Yemen,1
+midstream,2021,894,ZMB,Zambia,1
+midstream,2025,4,AFG,Afghanistan,1
+midstream,2025,8,ALB,Albania,1
+midstream,2025,10,ATA,Antarctica,1
+midstream,2025,12,DZA,Algeria,1
+midstream,2025,20,AND,Andorra,1
+midstream,2025,24,AGO,Angola,1
+midstream,2025,28,ATG,Antigua and Barbuda,1
+midstream,2025,31,AZE,Azerbaijan,1
+midstream,2025,32,ARG,Argentina,2
+midstream,2025,36,AUS,Australia,7
+midstream,2025,40,AUT,Austria,2
+midstream,2025,44,BHS,Bahamas,1
+midstream,2025,48,BHR,Bahrain,1
+midstream,2025,50,BGD,Bangladesh,1
+midstream,2025,51,ARM,Armenia,1
+midstream,2025,52,BRB,Barbados,1
+midstream,2025,56,BEL,Belgium,8
+midstream,2025,60,BMU,Bermuda,1
+midstream,2025,64,BTN,Bhutan,1
+midstream,2025,68,BOL,Bolivia (Plurinational State of),1
+midstream,2025,70,BIH,Bosnia Herzegovina,2
+midstream,2025,72,BWA,Botswana,1
+midstream,2025,76,BRA,Brazil,1
+midstream,2025,84,BLZ,Belize,1
+midstream,2025,90,SLB,Solomon Isds,1
+midstream,2025,96,BRN,Brunei Darussalam,2
+midstream,2025,100,BGR,Bulgaria,1
+midstream,2025,104,MMR,Myanmar,1
+midstream,2025,108,BDI,Burundi,1
+midstream,2025,112,BLR,Belarus,1
+midstream,2025,116,KHM,Cambodia,1
+midstream,2025,120,CMR,Cameroon,1
+midstream,2025,124,CAN,Canada,1
+midstream,2025,132,CPV,Cabo Verde,1
+midstream,2025,136,CYM,Cayman Isds,1
+midstream,2025,140,CAF,Central African Rep.,1
+midstream,2025,144,LKA,Sri Lanka,1
+midstream,2025,148,TCD,Chad,1
+midstream,2025,152,CHL,Chile,195
+midstream,2025,156,CHN,China,194
+midstream,2025,170,COL,Colombia,10
+midstream,2025,178,COG,Congo,1
+midstream,2025,180,COD,Dem. Rep. of the Congo,1
+midstream,2025,188,CRI,Costa Rica,2
+midstream,2025,191,HRV,Croatia,3
+midstream,2025,192,CUB,Cuba,1
+midstream,2025,196,CYP,Cyprus,1
+midstream,2025,203,CZE,Czechia,3
+midstream,2025,204,BEN,Benin,1
+midstream,2025,208,DNK,Denmark,3
+midstream,2025,212,DMA,Dominica,1
+midstream,2025,214,DOM,Dominican Rep.,1
+midstream,2025,218,ECU,Ecuador,1
+midstream,2025,222,SLV,El Salvador,1
+midstream,2025,226,GNQ,Equatorial Guinea,1
+midstream,2025,231,ETH,Ethiopia,1
+midstream,2025,232,ERI,Eritrea,1
+midstream,2025,233,EST,Estonia,1
+midstream,2025,234,FRO,Faroe Isds,1
+midstream,2025,242,FJI,Fiji,1
+midstream,2025,246,FIN,Finland,1
+midstream,2025,251,FRA,France,12
+midstream,2025,258,PYF,French Polynesia,1
+midstream,2025,260,ATF,Fr. South Antarctic Terr.,1
+midstream,2025,262,DJI,Djibouti,1
+midstream,2025,266,GAB,Gabon,1
+midstream,2025,268,GEO,Georgia,1
+midstream,2025,275,PSE,State of Palestine,1
+midstream,2025,276,DEU,Germany,181
+midstream,2025,288,GHA,Ghana,1
+midstream,2025,292,GIB,Gibraltar,1
+midstream,2025,300,GRC,Greece,3
+midstream,2025,304,GRL,Greenland,1
+midstream,2025,308,GRD,Grenada,1
+midstream,2025,316,GUM,Guam,1
+midstream,2025,320,GTM,Guatemala,2
+midstream,2025,324,GIN,Guinea,1
+midstream,2025,328,GUY,Guyana,1
+midstream,2025,332,HTI,Haiti,1
+midstream,2025,340,HND,Honduras,1
+midstream,2025,344,HKG,"China, Hong Kong SAR",1
+midstream,2025,348,HUN,Hungary,8
+midstream,2025,352,ISL,Iceland,1
+midstream,2025,360,IDN,Indonesia,2
+midstream,2025,364,IRN,Iran,1
+midstream,2025,368,IRQ,Iraq,1
+midstream,2025,372,IRL,Ireland,1
+midstream,2025,376,ISR,Israel,8
+midstream,2025,380,ITA,Italy,7
+midstream,2025,384,CIV,Côte d'Ivoire,1
+midstream,2025,388,JAM,Jamaica,1
+midstream,2025,392,JPN,Japan,10
+midstream,2025,398,KAZ,Kazakhstan,1
+midstream,2025,400,JOR,Jordan,1
+midstream,2025,404,KEN,Kenya,2
+midstream,2025,408,PRK,Dem. People's Rep. of Korea,1
+midstream,2025,410,KOR,Rep. of Korea,6
+midstream,2025,414,KWT,Kuwait,1
+midstream,2025,417,KGZ,Kyrgyzstan,1
+midstream,2025,418,LAO,Lao People's Dem. Rep.,1
+midstream,2025,422,LBN,Lebanon,1
+midstream,2025,426,LSO,Lesotho,1
+midstream,2025,428,LVA,Latvia,2
+midstream,2025,430,LBR,Liberia,1
+midstream,2025,434,LBY,Libya,1
+midstream,2025,440,LTU,Lithuania,1
+midstream,2025,442,LUX,Luxembourg,1
+midstream,2025,446,MAC,"China, Macao SAR",1
+midstream,2025,450,MDG,Madagascar,1
+midstream,2025,454,MWI,Malawi,1
+midstream,2025,458,MYS,Malaysia,1
+midstream,2025,462,MDV,Maldives,1
+midstream,2025,466,MLI,Mali,1
+midstream,2025,470,MLT,Malta,1
+midstream,2025,478,MRT,Mauritania,1
+midstream,2025,480,MUS,Mauritius,1
+midstream,2025,484,MEX,Mexico,1
+midstream,2025,490,S19,"Other Asia, nes",2
+midstream,2025,496,MNG,Mongolia,1
+midstream,2025,498,MDA,Rep. of Moldova,1
+midstream,2025,499,MNE,Montenegro,1
+midstream,2025,504,MAR,Morocco,2
+midstream,2025,508,MOZ,Mozambique,1
+midstream,2025,512,OMN,Oman,1
+midstream,2025,516,NAM,Namibia,2
+midstream,2025,520,NRU,Naoero,1
+midstream,2025,524,NPL,Nepal,1
+midstream,2025,528,NLD,Netherlands,16
+midstream,2025,531,CUW,Curaçao,1
+midstream,2025,533,ABW,Aruba,1
+midstream,2025,534,SXM,Sint Maarten,1
+midstream,2025,535,BES,Bonaire,1
+midstream,2025,540,NCL,New Caledonia,1
+midstream,2025,548,VUT,Vanuatu,1
+midstream,2025,554,NZL,New Zealand,6
+midstream,2025,558,NIC,Nicaragua,1
+midstream,2025,562,NER,Niger,1
+midstream,2025,566,NGA,Nigeria,1
+midstream,2025,579,NOR,Norway,1
+midstream,2025,584,MHL,Marshall Isds,1
+midstream,2025,586,PAK,Pakistan,1
+midstream,2025,591,PAN,Panama,1
+midstream,2025,598,PNG,Papua New Guinea,1
+midstream,2025,600,PRY,Paraguay,1
+midstream,2025,604,PER,Peru,1
+midstream,2025,608,PHL,Philippines,1
+midstream,2025,612,PCN,Pitcairn,1
+midstream,2025,616,POL,Poland,6
+midstream,2025,620,PRT,Portugal,1
+midstream,2025,626,TLS,Timor-Leste,1
+midstream,2025,634,QAT,Qatar,1
+midstream,2025,642,ROU,Romania,3
+midstream,2025,643,RUS,Russian Federation,3
+midstream,2025,646,RWA,Rwanda,1
+midstream,2025,666,SPM,Saint Pierre and Miquelon,1
+midstream,2025,670,VCT,Saint Vincent and the Grenadines,1
+midstream,2025,674,SMR,San Marino,1
+midstream,2025,682,SAU,Saudi Arabia,1
+midstream,2025,686,SEN,Senegal,1
+midstream,2025,688,SRB,Serbia,3
+midstream,2025,690,SYC,Seychelles,1
+midstream,2025,694,SLE,Sierra Leone,1
+midstream,2025,699,IND,India,54
+midstream,2025,702,SGP,Singapore,5
+midstream,2025,703,SVK,Slovakia,1
+midstream,2025,704,VNM,Viet Nam,1
+midstream,2025,705,SVN,Slovenia,1
+midstream,2025,706,SOM,Somalia,1
+midstream,2025,710,ZAF,South Africa,15
+midstream,2025,716,ZWE,Zimbabwe,1
+midstream,2025,724,ESP,Spain,13
+midstream,2025,729,SDN,Sudan,1
+midstream,2025,740,SUR,Suriname,1
+midstream,2025,748,SWZ,Eswatini,1
+midstream,2025,752,SWE,Sweden,6
+midstream,2025,757,CHE,Switzerland,4
+midstream,2025,760,SYR,Syria,1
+midstream,2025,762,TJK,Tajikistan,1
+midstream,2025,764,THA,Thailand,4
+midstream,2025,768,TGO,Togo,1
+midstream,2025,776,TON,Tonga,1
+midstream,2025,780,TTO,Trinidad and Tobago,3
+midstream,2025,784,ARE,United Arab Emirates,1
+midstream,2025,788,TUN,Tunisia,1
+midstream,2025,792,TUR,Türkiye,7
+midstream,2025,795,TKM,Turkmenistan,1
+midstream,2025,800,UGA,Uganda,2
+midstream,2025,804,UKR,Ukraine,1
+midstream,2025,807,MKD,North Macedonia,1
+midstream,2025,818,EGY,Egypt,8
+midstream,2025,826,GBR,United Kingdom,10
+midstream,2025,834,TZA,United Rep. of Tanzania,1
+midstream,2025,842,USA,USA,68
+midstream,2025,854,BFA,Burkina Faso,1
+midstream,2025,858,URY,Uruguay,1
+midstream,2025,860,UZB,Uzbekistan,2
+midstream,2025,862,VEN,Venezuela,1
+midstream,2025,876,WLF,Wallis and Futuna Isds,1
+midstream,2025,882,WSM,Samoa,1
+midstream,2025,887,YEM,Yemen,1
+midstream,2025,894,ZMB,Zambia,1
+downstream,2015,4,AFG,Afghanistan,1
+downstream,2015,8,ALB,Albania,1
+downstream,2015,10,ATA,Antarctica,1
+downstream,2015,12,DZA,Algeria,1
+downstream,2015,16,ASM,American Samoa,1
+downstream,2015,20,AND,Andorra,1
+downstream,2015,24,AGO,Angola,1
+downstream,2015,28,ATG,Antigua and Barbuda,1
+downstream,2015,31,AZE,Azerbaijan,1
+downstream,2015,32,ARG,Argentina,1
+downstream,2015,36,AUS,Australia,2
+downstream,2015,40,AUT,Austria,1
+downstream,2015,44,BHS,Bahamas,1
+downstream,2015,48,BHR,Bahrain,2
+downstream,2015,50,BGD,Bangladesh,1
+downstream,2015,51,ARM,Armenia,1
+downstream,2015,52,BRB,Barbados,1
+downstream,2015,56,BEL,Belgium,2
+downstream,2015,60,BMU,Bermuda,1
+downstream,2015,64,BTN,Bhutan,1
+downstream,2015,68,BOL,Bolivia (Plurinational State of),1
+downstream,2015,70,BIH,Bosnia Herzegovina,1
+downstream,2015,72,BWA,Botswana,1
+downstream,2015,74,BVT,Bouvet Island,1
+downstream,2015,76,BRA,Brazil,1
+downstream,2015,84,BLZ,Belize,1
+downstream,2015,90,SLB,Solomon Isds,1
+downstream,2015,92,VGB,Br. Virgin Isds,1
+downstream,2015,96,BRN,Brunei Darussalam,1
+downstream,2015,100,BGR,Bulgaria,1
+downstream,2015,104,MMR,Myanmar,1
+downstream,2015,108,BDI,Burundi,1
+downstream,2015,112,BLR,Belarus,1
+downstream,2015,116,KHM,Cambodia,1
+downstream,2015,120,CMR,Cameroon,1
+downstream,2015,124,CAN,Canada,2
+downstream,2015,132,CPV,Cabo Verde,1
+downstream,2015,136,CYM,Cayman Isds,1
+downstream,2015,140,CAF,Central African Rep.,1
+downstream,2015,144,LKA,Sri Lanka,1
+downstream,2015,148,TCD,Chad,1
+downstream,2015,152,CHL,Chile,1
+downstream,2015,156,CHN,China,209
+downstream,2015,162,CXR,Christmas Isds,1
+downstream,2015,170,COL,Colombia,1
+downstream,2015,174,COM,Comoros,1
+downstream,2015,178,COG,Congo,1
+downstream,2015,180,COD,Dem. Rep. of the Congo,1
+downstream,2015,184,COK,Cook Isds,1
+downstream,2015,188,CRI,Costa Rica,1
+downstream,2015,191,HRV,Croatia,1
+downstream,2015,192,CUB,Cuba,1
+downstream,2015,196,CYP,Cyprus,1
+downstream,2015,203,CZE,Czechia,1
+downstream,2015,204,BEN,Benin,1
+downstream,2015,208,DNK,Denmark,3
+downstream,2015,212,DMA,Dominica,1
+downstream,2015,214,DOM,Dominican Rep.,1
+downstream,2015,218,ECU,Ecuador,1
+downstream,2015,222,SLV,El Salvador,1
+downstream,2015,226,GNQ,Equatorial Guinea,1
+downstream,2015,231,ETH,Ethiopia,1
+downstream,2015,232,ERI,Eritrea,1
+downstream,2015,233,EST,Estonia,1
+downstream,2015,234,FRO,Faroe Isds,1
+downstream,2015,238,FLK,Falkland Isds (Malvinas),1
+downstream,2015,242,FJI,Fiji,1
+downstream,2015,246,FIN,Finland,1
+downstream,2015,251,FRA,France,13
+downstream,2015,258,PYF,French Polynesia,1
+downstream,2015,260,ATF,Fr. South Antarctic Terr.,1
+downstream,2015,262,DJI,Djibouti,1
+downstream,2015,266,GAB,Gabon,1
+downstream,2015,268,GEO,Georgia,1
+downstream,2015,270,GMB,Gambia,1
+downstream,2015,275,PSE,State of Palestine,1
+downstream,2015,276,DEU,Germany,92
+downstream,2015,288,GHA,Ghana,1
+downstream,2015,292,GIB,Gibraltar,1
+downstream,2015,296,KIR,Kiribati,1
+downstream,2015,300,GRC,Greece,1
+downstream,2015,304,GRL,Greenland,1
+downstream,2015,308,GRD,Grenada,1
+downstream,2015,316,GUM,Guam,1
+downstream,2015,320,GTM,Guatemala,1
+downstream,2015,324,GIN,Guinea,1
+downstream,2015,328,GUY,Guyana,1
+downstream,2015,332,HTI,Haiti,1
+downstream,2015,336,VAT,Holy See (Vatican City State),1
+downstream,2015,340,HND,Honduras,1
+downstream,2015,344,HKG,"China, Hong Kong SAR",17
+downstream,2015,348,HUN,Hungary,1
+downstream,2015,352,ISL,Iceland,1
+downstream,2015,360,IDN,Indonesia,2
+downstream,2015,364,IRN,Iran,1
+downstream,2015,368,IRQ,Iraq,1
+downstream,2015,372,IRL,Ireland,1
+downstream,2015,376,ISR,Israel,2
+downstream,2015,380,ITA,Italy,1
+downstream,2015,384,CIV,Côte d'Ivoire,1
+downstream,2015,388,JAM,Jamaica,1
+downstream,2015,392,JPN,Japan,152
+downstream,2015,398,KAZ,Kazakhstan,1
+downstream,2015,400,JOR,Jordan,1
+downstream,2015,404,KEN,Kenya,1
+downstream,2015,408,PRK,Dem. People's Rep. of Korea,1
+downstream,2015,410,KOR,Rep. of Korea,115
+downstream,2015,414,KWT,Kuwait,1
+downstream,2015,417,KGZ,Kyrgyzstan,1
+downstream,2015,418,LAO,Lao People's Dem. Rep.,1
+downstream,2015,422,LBN,Lebanon,1
+downstream,2015,426,LSO,Lesotho,1
+downstream,2015,428,LVA,Latvia,1
+downstream,2015,430,LBR,Liberia,1
+downstream,2015,434,LBY,Libya,1
+downstream,2015,440,LTU,Lithuania,1
+downstream,2015,442,LUX,Luxembourg,1
+downstream,2015,446,MAC,"China, Macao SAR",1
+downstream,2015,450,MDG,Madagascar,1
+downstream,2015,454,MWI,Malawi,1
+downstream,2015,458,MYS,Malaysia,2
+downstream,2015,462,MDV,Maldives,1
+downstream,2015,466,MLI,Mali,1
+downstream,2015,470,MLT,Malta,1
+downstream,2015,478,MRT,Mauritania,1
+downstream,2015,480,MUS,Mauritius,1
+downstream,2015,484,MEX,Mexico,1
+downstream,2015,490,S19,"Other Asia, nes",1
+downstream,2015,496,MNG,Mongolia,1
+downstream,2015,498,MDA,Rep. of Moldova,1
+downstream,2015,499,MNE,Montenegro,1
+downstream,2015,504,MAR,Morocco,1
+downstream,2015,508,MOZ,Mozambique,1
+downstream,2015,512,OMN,Oman,1
+downstream,2015,516,NAM,Namibia,1
+downstream,2015,520,NRU,Naoero,1
+downstream,2015,524,NPL,Nepal,1
+downstream,2015,528,NLD,Netherlands,14
+downstream,2015,531,CUW,Curaçao,1
+downstream,2015,533,ABW,Aruba,1
+downstream,2015,534,SXM,Sint Maarten,1
+downstream,2015,535,BES,Bonaire,1
+downstream,2015,540,NCL,New Caledonia,1
+downstream,2015,548,VUT,Vanuatu,1
+downstream,2015,554,NZL,New Zealand,2
+downstream,2015,558,NIC,Nicaragua,1
+downstream,2015,562,NER,Niger,1
+downstream,2015,566,NGA,Nigeria,1
+downstream,2015,579,NOR,Norway,1
+downstream,2015,581,UMI,United States Minor Outlying Islands,1
+downstream,2015,584,MHL,Marshall Isds,1
+downstream,2015,585,PLW,Palau,1
+downstream,2015,586,PAK,Pakistan,1
+downstream,2015,591,PAN,Panama,1
+downstream,2015,598,PNG,Papua New Guinea,1
+downstream,2015,600,PRY,Paraguay,1
+downstream,2015,604,PER,Peru,1
+downstream,2015,608,PHL,Philippines,1
+downstream,2015,612,PCN,Pitcairn,1
+downstream,2015,616,POL,Poland,2
+downstream,2015,620,PRT,Portugal,3
+downstream,2015,624,GNB,Guinea-Bissau,1
+downstream,2015,626,TLS,Timor-Leste,1
+downstream,2015,634,QAT,Qatar,1
+downstream,2015,642,ROU,Romania,2
+downstream,2015,643,RUS,Russian Federation,2
+downstream,2015,646,RWA,Rwanda,1
+downstream,2015,652,BLM,Saint Barthélemy,1
+downstream,2015,659,KNA,Saint Kitts and Nevis,1
+downstream,2015,660,AIA,Anguilla,1
+downstream,2015,662,LCA,Saint Lucia,1
+downstream,2015,666,SPM,Saint Pierre and Miquelon,1
+downstream,2015,670,VCT,Saint Vincent and the Grenadines,1
+downstream,2015,674,SMR,San Marino,1
+downstream,2015,678,STP,Sao Tome and Principe,1
+downstream,2015,682,SAU,Saudi Arabia,1
+downstream,2015,686,SEN,Senegal,2
+downstream,2015,688,SRB,Serbia,2
+downstream,2015,690,SYC,Seychelles,1
+downstream,2015,694,SLE,Sierra Leone,1
+downstream,2015,699,IND,India,1
+downstream,2015,702,SGP,Singapore,7
+downstream,2015,703,SVK,Slovakia,1
+downstream,2015,704,VNM,Viet Nam,4
+downstream,2015,705,SVN,Slovenia,1
+downstream,2015,706,SOM,Somalia,1
+downstream,2015,710,ZAF,South Africa,4
+downstream,2015,716,ZWE,Zimbabwe,1
+downstream,2015,724,ESP,Spain,6
+downstream,2015,728,SSD,South Sudan,1
+downstream,2015,729,SDN,Sudan,1
+downstream,2015,740,SUR,Suriname,1
+downstream,2015,748,SWZ,Eswatini,1
+downstream,2015,752,SWE,Sweden,2
+downstream,2015,757,CHE,Switzerland,2
+downstream,2015,760,SYR,Syria,1
+downstream,2015,762,TJK,Tajikistan,1
+downstream,2015,764,THA,Thailand,2
+downstream,2015,768,TGO,Togo,1
+downstream,2015,772,TKL,Tokelau,1
+downstream,2015,776,TON,Tonga,1
+downstream,2015,780,TTO,Trinidad and Tobago,1
+downstream,2015,784,ARE,United Arab Emirates,4
+downstream,2015,788,TUN,Tunisia,1
+downstream,2015,792,TUR,Türkiye,3
+downstream,2015,795,TKM,Turkmenistan,1
+downstream,2015,800,UGA,Uganda,1
+downstream,2015,804,UKR,Ukraine,1
+downstream,2015,807,MKD,North Macedonia,1
+downstream,2015,818,EGY,Egypt,2
+downstream,2015,826,GBR,United Kingdom,4
+downstream,2015,834,TZA,United Rep. of Tanzania,1
+downstream,2015,842,USA,USA,50
+downstream,2015,854,BFA,Burkina Faso,1
+downstream,2015,858,URY,Uruguay,1
+downstream,2015,860,UZB,Uzbekistan,1
+downstream,2015,862,VEN,Venezuela,1
+downstream,2015,876,WLF,Wallis and Futuna Isds,1
+downstream,2015,882,WSM,Samoa,1
+downstream,2015,887,YEM,Yemen,1
+downstream,2015,894,ZMB,Zambia,1
+downstream,2018,4,AFG,Afghanistan,1
+downstream,2018,8,ALB,Albania,1
+downstream,2018,10,ATA,Antarctica,1
+downstream,2018,12,DZA,Algeria,1
+downstream,2018,16,ASM,American Samoa,1
+downstream,2018,20,AND,Andorra,1
+downstream,2018,24,AGO,Angola,1
+downstream,2018,28,ATG,Antigua and Barbuda,1
+downstream,2018,31,AZE,Azerbaijan,1
+downstream,2018,32,ARG,Argentina,1
+downstream,2018,36,AUS,Australia,6
+downstream,2018,40,AUT,Austria,3
+downstream,2018,44,BHS,Bahamas,1
+downstream,2018,48,BHR,Bahrain,1
+downstream,2018,50,BGD,Bangladesh,1
+downstream,2018,51,ARM,Armenia,1
+downstream,2018,52,BRB,Barbados,1
+downstream,2018,56,BEL,Belgium,3
+downstream,2018,60,BMU,Bermuda,1
+downstream,2018,64,BTN,Bhutan,1
+downstream,2018,68,BOL,Bolivia (Plurinational State of),1
+downstream,2018,70,BIH,Bosnia Herzegovina,1
+downstream,2018,72,BWA,Botswana,1
+downstream,2018,76,BRA,Brazil,1
+downstream,2018,84,BLZ,Belize,1
+downstream,2018,90,SLB,Solomon Isds,1
+downstream,2018,92,VGB,Br. Virgin Isds,1
+downstream,2018,96,BRN,Brunei Darussalam,1
+downstream,2018,100,BGR,Bulgaria,1
+downstream,2018,104,MMR,Myanmar,1
+downstream,2018,108,BDI,Burundi,1
+downstream,2018,112,BLR,Belarus,1
+downstream,2018,116,KHM,Cambodia,1
+downstream,2018,120,CMR,Cameroon,1
+downstream,2018,124,CAN,Canada,1
+downstream,2018,132,CPV,Cabo Verde,1
+downstream,2018,136,CYM,Cayman Isds,1
+downstream,2018,140,CAF,Central African Rep.,1
+downstream,2018,144,LKA,Sri Lanka,1
+downstream,2018,148,TCD,Chad,1
+downstream,2018,152,CHL,Chile,1
+downstream,2018,156,CHN,China,219
+downstream,2018,162,CXR,Christmas Isds,1
+downstream,2018,166,CCK,Cocos Isds,1
+downstream,2018,170,COL,Colombia,1
+downstream,2018,174,COM,Comoros,1
+downstream,2018,178,COG,Congo,1
+downstream,2018,180,COD,Dem. Rep. of the Congo,1
+downstream,2018,184,COK,Cook Isds,1
+downstream,2018,188,CRI,Costa Rica,1
+downstream,2018,191,HRV,Croatia,1
+downstream,2018,192,CUB,Cuba,1
+downstream,2018,196,CYP,Cyprus,1
+downstream,2018,203,CZE,Czechia,2
+downstream,2018,204,BEN,Benin,1
+downstream,2018,208,DNK,Denmark,11
+downstream,2018,212,DMA,Dominica,1
+downstream,2018,214,DOM,Dominican Rep.,1
+downstream,2018,218,ECU,Ecuador,1
+downstream,2018,222,SLV,El Salvador,1
+downstream,2018,226,GNQ,Equatorial Guinea,1
+downstream,2018,231,ETH,Ethiopia,1
+downstream,2018,232,ERI,Eritrea,1
+downstream,2018,233,EST,Estonia,1
+downstream,2018,234,FRO,Faroe Isds,1
+downstream,2018,238,FLK,Falkland Isds (Malvinas),1
+downstream,2018,242,FJI,Fiji,1
+downstream,2018,246,FIN,Finland,1
+downstream,2018,251,FRA,France,16
+downstream,2018,258,PYF,French Polynesia,1
+downstream,2018,260,ATF,Fr. South Antarctic Terr.,1
+downstream,2018,262,DJI,Djibouti,1
+downstream,2018,266,GAB,Gabon,1
+downstream,2018,268,GEO,Georgia,1
+downstream,2018,270,GMB,Gambia,1
+downstream,2018,275,PSE,State of Palestine,1
+downstream,2018,276,DEU,Germany,89
+downstream,2018,288,GHA,Ghana,1
+downstream,2018,292,GIB,Gibraltar,1
+downstream,2018,296,KIR,Kiribati,1
+downstream,2018,300,GRC,Greece,1
+downstream,2018,304,GRL,Greenland,1
+downstream,2018,308,GRD,Grenada,1
+downstream,2018,316,GUM,Guam,1
+downstream,2018,320,GTM,Guatemala,1
+downstream,2018,324,GIN,Guinea,1
+downstream,2018,328,GUY,Guyana,1
+downstream,2018,332,HTI,Haiti,1
+downstream,2018,336,VAT,Holy See (Vatican City State),1
+downstream,2018,340,HND,Honduras,1
+downstream,2018,344,HKG,"China, Hong Kong SAR",19
+downstream,2018,348,HUN,Hungary,2
+downstream,2018,352,ISL,Iceland,1
+downstream,2018,360,IDN,Indonesia,1
+downstream,2018,364,IRN,Iran,1
+downstream,2018,368,IRQ,Iraq,1
+downstream,2018,372,IRL,Ireland,1
+downstream,2018,376,ISR,Israel,1
+downstream,2018,380,ITA,Italy,1
+downstream,2018,384,CIV,Côte d'Ivoire,1
+downstream,2018,388,JAM,Jamaica,1
+downstream,2018,392,JPN,Japan,116
+downstream,2018,398,KAZ,Kazakhstan,1
+downstream,2018,400,JOR,Jordan,1
+downstream,2018,404,KEN,Kenya,1
+downstream,2018,408,PRK,Dem. People's Rep. of Korea,1
+downstream,2018,410,KOR,Rep. of Korea,163
+downstream,2018,414,KWT,Kuwait,1
+downstream,2018,417,KGZ,Kyrgyzstan,1
+downstream,2018,418,LAO,Lao People's Dem. Rep.,1
+downstream,2018,422,LBN,Lebanon,1
+downstream,2018,426,LSO,Lesotho,1
+downstream,2018,428,LVA,Latvia,1
+downstream,2018,430,LBR,Liberia,1
+downstream,2018,434,LBY,Libya,1
+downstream,2018,440,LTU,Lithuania,2
+downstream,2018,442,LUX,Luxembourg,1
+downstream,2018,446,MAC,"China, Macao SAR",1
+downstream,2018,450,MDG,Madagascar,1
+downstream,2018,454,MWI,Malawi,1
+downstream,2018,458,MYS,Malaysia,1
+downstream,2018,462,MDV,Maldives,1
+downstream,2018,466,MLI,Mali,1
+downstream,2018,470,MLT,Malta,1
+downstream,2018,478,MRT,Mauritania,1
+downstream,2018,480,MUS,Mauritius,1
+downstream,2018,484,MEX,Mexico,3
+downstream,2018,490,S19,"Other Asia, nes",1
+downstream,2018,496,MNG,Mongolia,1
+downstream,2018,498,MDA,Rep. of Moldova,1
+downstream,2018,499,MNE,Montenegro,1
+downstream,2018,504,MAR,Morocco,1
+downstream,2018,508,MOZ,Mozambique,1
+downstream,2018,512,OMN,Oman,1
+downstream,2018,516,NAM,Namibia,1
+downstream,2018,524,NPL,Nepal,1
+downstream,2018,528,NLD,Netherlands,7
+downstream,2018,531,CUW,Curaçao,1
+downstream,2018,533,ABW,Aruba,1
+downstream,2018,534,SXM,Sint Maarten,1
+downstream,2018,535,BES,Bonaire,1
+downstream,2018,540,NCL,New Caledonia,1
+downstream,2018,548,VUT,Vanuatu,1
+downstream,2018,554,NZL,New Zealand,3
+downstream,2018,558,NIC,Nicaragua,1
+downstream,2018,562,NER,Niger,1
+downstream,2018,566,NGA,Nigeria,1
+downstream,2018,570,NIU,Niue,1
+downstream,2018,579,NOR,Norway,1
+downstream,2018,580,MNP,N. Mariana Isds,1
+downstream,2018,583,FSM,FS Micronesia,1
+downstream,2018,584,MHL,Marshall Isds,1
+downstream,2018,585,PLW,Palau,1
+downstream,2018,586,PAK,Pakistan,1
+downstream,2018,591,PAN,Panama,1
+downstream,2018,598,PNG,Papua New Guinea,1
+downstream,2018,600,PRY,Paraguay,1
+downstream,2018,604,PER,Peru,1
+downstream,2018,608,PHL,Philippines,1
+downstream,2018,616,POL,Poland,11
+downstream,2018,620,PRT,Portugal,3
+downstream,2018,624,GNB,Guinea-Bissau,1
+downstream,2018,626,TLS,Timor-Leste,1
+downstream,2018,634,QAT,Qatar,1
+downstream,2018,642,ROU,Romania,2
+downstream,2018,643,RUS,Russian Federation,2
+downstream,2018,646,RWA,Rwanda,1
+downstream,2018,652,BLM,Saint Barthélemy,1
+downstream,2018,654,SHN,Saint Helena,1
+downstream,2018,659,KNA,Saint Kitts and Nevis,1
+downstream,2018,660,AIA,Anguilla,1
+downstream,2018,662,LCA,Saint Lucia,1
+downstream,2018,666,SPM,Saint Pierre and Miquelon,1
+downstream,2018,670,VCT,Saint Vincent and the Grenadines,1
+downstream,2018,674,SMR,San Marino,1
+downstream,2018,678,STP,Sao Tome and Principe,1
+downstream,2018,682,SAU,Saudi Arabia,1
+downstream,2018,686,SEN,Senegal,1
+downstream,2018,688,SRB,Serbia,3
+downstream,2018,690,SYC,Seychelles,1
+downstream,2018,694,SLE,Sierra Leone,1
+downstream,2018,699,IND,India,4
+downstream,2018,702,SGP,Singapore,7
+downstream,2018,703,SVK,Slovakia,1
+downstream,2018,704,VNM,Viet Nam,4
+downstream,2018,705,SVN,Slovenia,2
+downstream,2018,706,SOM,Somalia,1
+downstream,2018,710,ZAF,South Africa,6
+downstream,2018,716,ZWE,Zimbabwe,1
+downstream,2018,724,ESP,Spain,8
+downstream,2018,728,SSD,South Sudan,1
+downstream,2018,729,SDN,Sudan,1
+downstream,2018,740,SUR,Suriname,1
+downstream,2018,748,SWZ,Eswatini,1
+downstream,2018,752,SWE,Sweden,3
+downstream,2018,757,CHE,Switzerland,3
+downstream,2018,760,SYR,Syria,1
+downstream,2018,762,TJK,Tajikistan,1
+downstream,2018,764,THA,Thailand,1
+downstream,2018,768,TGO,Togo,1
+downstream,2018,776,TON,Tonga,1
+downstream,2018,780,TTO,Trinidad and Tobago,1
+downstream,2018,784,ARE,United Arab Emirates,9
+downstream,2018,788,TUN,Tunisia,1
+downstream,2018,792,TUR,Türkiye,4
+downstream,2018,795,TKM,Turkmenistan,1
+downstream,2018,796,TCA,Turks and Caicos Isds,1
+downstream,2018,800,UGA,Uganda,1
+downstream,2018,804,UKR,Ukraine,1
+downstream,2018,807,MKD,North Macedonia,1
+downstream,2018,818,EGY,Egypt,1
+downstream,2018,826,GBR,United Kingdom,7
+downstream,2018,834,TZA,United Rep. of Tanzania,1
+downstream,2018,842,USA,USA,96
+downstream,2018,854,BFA,Burkina Faso,1
+downstream,2018,858,URY,Uruguay,1
+downstream,2018,860,UZB,Uzbekistan,1
+downstream,2018,862,VEN,Venezuela,1
+downstream,2018,876,WLF,Wallis and Futuna Isds,1
+downstream,2018,882,WSM,Samoa,1
+downstream,2018,887,YEM,Yemen,1
+downstream,2018,894,ZMB,Zambia,1
+downstream,2021,4,AFG,Afghanistan,1
+downstream,2021,8,ALB,Albania,1
+downstream,2021,10,ATA,Antarctica,1
+downstream,2021,12,DZA,Algeria,1
+downstream,2021,16,ASM,American Samoa,1
+downstream,2021,20,AND,Andorra,1
+downstream,2021,24,AGO,Angola,1
+downstream,2021,28,ATG,Antigua and Barbuda,1
+downstream,2021,31,AZE,Azerbaijan,1
+downstream,2021,32,ARG,Argentina,1
+downstream,2021,36,AUS,Australia,4
+downstream,2021,40,AUT,Austria,1
+downstream,2021,44,BHS,Bahamas,1
+downstream,2021,48,BHR,Bahrain,1
+downstream,2021,50,BGD,Bangladesh,1
+downstream,2021,51,ARM,Armenia,1
+downstream,2021,52,BRB,Barbados,1
+downstream,2021,56,BEL,Belgium,1
+downstream,2021,60,BMU,Bermuda,1
+downstream,2021,64,BTN,Bhutan,1
+downstream,2021,68,BOL,Bolivia (Plurinational State of),1
+downstream,2021,70,BIH,Bosnia Herzegovina,1
+downstream,2021,72,BWA,Botswana,1
+downstream,2021,76,BRA,Brazil,1
+downstream,2021,84,BLZ,Belize,1
+downstream,2021,86,IOT,Br. Indian Ocean Terr.,1
+downstream,2021,90,SLB,Solomon Isds,1
+downstream,2021,92,VGB,Br. Virgin Isds,1
+downstream,2021,96,BRN,Brunei Darussalam,1
+downstream,2021,100,BGR,Bulgaria,1
+downstream,2021,104,MMR,Myanmar,1
+downstream,2021,108,BDI,Burundi,1
+downstream,2021,112,BLR,Belarus,1
+downstream,2021,116,KHM,Cambodia,1
+downstream,2021,120,CMR,Cameroon,1
+downstream,2021,124,CAN,Canada,2
+downstream,2021,132,CPV,Cabo Verde,1
+downstream,2021,136,CYM,Cayman Isds,1
+downstream,2021,140,CAF,Central African Rep.,1
+downstream,2021,144,LKA,Sri Lanka,1
+downstream,2021,148,TCD,Chad,1
+downstream,2021,152,CHL,Chile,1
+downstream,2021,156,CHN,China,221
+downstream,2021,162,CXR,Christmas Isds,1
+downstream,2021,166,CCK,Cocos Isds,1
+downstream,2021,170,COL,Colombia,1
+downstream,2021,174,COM,Comoros,1
+downstream,2021,178,COG,Congo,1
+downstream,2021,180,COD,Dem. Rep. of the Congo,1
+downstream,2021,184,COK,Cook Isds,1
+downstream,2021,188,CRI,Costa Rica,1
+downstream,2021,191,HRV,Croatia,1
+downstream,2021,192,CUB,Cuba,1
+downstream,2021,196,CYP,Cyprus,1
+downstream,2021,203,CZE,Czechia,2
+downstream,2021,204,BEN,Benin,1
+downstream,2021,208,DNK,Denmark,3
+downstream,2021,212,DMA,Dominica,1
+downstream,2021,214,DOM,Dominican Rep.,1
+downstream,2021,218,ECU,Ecuador,1
+downstream,2021,222,SLV,El Salvador,1
+downstream,2021,226,GNQ,Equatorial Guinea,1
+downstream,2021,231,ETH,Ethiopia,1
+downstream,2021,232,ERI,Eritrea,1
+downstream,2021,233,EST,Estonia,1
+downstream,2021,234,FRO,Faroe Isds,1
+downstream,2021,238,FLK,Falkland Isds (Malvinas),1
+downstream,2021,242,FJI,Fiji,2
+downstream,2021,246,FIN,Finland,1
+downstream,2021,251,FRA,France,10
+downstream,2021,258,PYF,French Polynesia,1
+downstream,2021,260,ATF,Fr. South Antarctic Terr.,1
+downstream,2021,262,DJI,Djibouti,1
+downstream,2021,266,GAB,Gabon,1
+downstream,2021,268,GEO,Georgia,1
+downstream,2021,270,GMB,Gambia,1
+downstream,2021,275,PSE,State of Palestine,1
+downstream,2021,276,DEU,Germany,91
+downstream,2021,288,GHA,Ghana,1
+downstream,2021,292,GIB,Gibraltar,1
+downstream,2021,296,KIR,Kiribati,1
+downstream,2021,300,GRC,Greece,2
+downstream,2021,304,GRL,Greenland,1
+downstream,2021,308,GRD,Grenada,1
+downstream,2021,316,GUM,Guam,1
+downstream,2021,320,GTM,Guatemala,1
+downstream,2021,324,GIN,Guinea,1
+downstream,2021,328,GUY,Guyana,1
+downstream,2021,332,HTI,Haiti,1
+downstream,2021,336,VAT,Holy See (Vatican City State),1
+downstream,2021,340,HND,Honduras,1
+downstream,2021,344,HKG,"China, Hong Kong SAR",18
+downstream,2021,348,HUN,Hungary,22
+downstream,2021,352,ISL,Iceland,1
+downstream,2021,360,IDN,Indonesia,1
+downstream,2021,364,IRN,Iran,1
+downstream,2021,368,IRQ,Iraq,1
+downstream,2021,372,IRL,Ireland,2
+downstream,2021,376,ISR,Israel,1
+downstream,2021,380,ITA,Italy,2
+downstream,2021,384,CIV,Côte d'Ivoire,1
+downstream,2021,388,JAM,Jamaica,1
+downstream,2021,392,JPN,Japan,9
+downstream,2021,398,KAZ,Kazakhstan,1
+downstream,2021,400,JOR,Jordan,1
+downstream,2021,404,KEN,Kenya,1
+downstream,2021,408,PRK,Dem. People's Rep. of Korea,1
+downstream,2021,410,KOR,Rep. of Korea,47
+downstream,2021,414,KWT,Kuwait,1
+downstream,2021,417,KGZ,Kyrgyzstan,1
+downstream,2021,418,LAO,Lao People's Dem. Rep.,1
+downstream,2021,422,LBN,Lebanon,2
+downstream,2021,426,LSO,Lesotho,1
+downstream,2021,428,LVA,Latvia,1
+downstream,2021,430,LBR,Liberia,1
+downstream,2021,434,LBY,Libya,1
+downstream,2021,440,LTU,Lithuania,1
+downstream,2021,442,LUX,Luxembourg,1
+downstream,2021,446,MAC,"China, Macao SAR",1
+downstream,2021,450,MDG,Madagascar,1
+downstream,2021,454,MWI,Malawi,1
+downstream,2021,458,MYS,Malaysia,2
+downstream,2021,462,MDV,Maldives,1
+downstream,2021,466,MLI,Mali,1
+downstream,2021,470,MLT,Malta,1
+downstream,2021,478,MRT,Mauritania,1
+downstream,2021,480,MUS,Mauritius,1
+downstream,2021,484,MEX,Mexico,12
+downstream,2021,490,S19,"Other Asia, nes",3
+downstream,2021,496,MNG,Mongolia,1
+downstream,2021,498,MDA,Rep. of Moldova,1
+downstream,2021,499,MNE,Montenegro,1
+downstream,2021,500,MSR,Montserrat,1
+downstream,2021,504,MAR,Morocco,1
+downstream,2021,508,MOZ,Mozambique,1
+downstream,2021,512,OMN,Oman,1
+downstream,2021,516,NAM,Namibia,1
+downstream,2021,520,NRU,Naoero,1
+downstream,2021,524,NPL,Nepal,1
+downstream,2021,528,NLD,Netherlands,4
+downstream,2021,531,CUW,Curaçao,1
+downstream,2021,533,ABW,Aruba,1
+downstream,2021,534,SXM,Sint Maarten,1
+downstream,2021,535,BES,Bonaire,1
+downstream,2021,540,NCL,New Caledonia,1
+downstream,2021,548,VUT,Vanuatu,1
+downstream,2021,554,NZL,New Zealand,3
+downstream,2021,558,NIC,Nicaragua,1
+downstream,2021,562,NER,Niger,1
+downstream,2021,566,NGA,Nigeria,1
+downstream,2021,570,NIU,Niue,1
+downstream,2021,579,NOR,Norway,1
+downstream,2021,580,MNP,N. Mariana Isds,1
+downstream,2021,581,UMI,United States Minor Outlying Islands,1
+downstream,2021,583,FSM,FS Micronesia,1
+downstream,2021,584,MHL,Marshall Isds,1
+downstream,2021,585,PLW,Palau,1
+downstream,2021,586,PAK,Pakistan,1
+downstream,2021,591,PAN,Panama,1
+downstream,2021,598,PNG,Papua New Guinea,1
+downstream,2021,600,PRY,Paraguay,1
+downstream,2021,604,PER,Peru,1
+downstream,2021,608,PHL,Philippines,1
+downstream,2021,616,POL,Poland,110
+downstream,2021,620,PRT,Portugal,2
+downstream,2021,624,GNB,Guinea-Bissau,1
+downstream,2021,626,TLS,Timor-Leste,1
+downstream,2021,634,QAT,Qatar,1
+downstream,2021,642,ROU,Romania,2
+downstream,2021,643,RUS,Russian Federation,4
+downstream,2021,646,RWA,Rwanda,1
+downstream,2021,652,BLM,Saint Barthélemy,1
+downstream,2021,654,SHN,Saint Helena,1
+downstream,2021,659,KNA,Saint Kitts and Nevis,1
+downstream,2021,660,AIA,Anguilla,1
+downstream,2021,662,LCA,Saint Lucia,1
+downstream,2021,666,SPM,Saint Pierre and Miquelon,1
+downstream,2021,670,VCT,Saint Vincent and the Grenadines,1
+downstream,2021,674,SMR,San Marino,1
+downstream,2021,678,STP,Sao Tome and Principe,1
+downstream,2021,682,SAU,Saudi Arabia,1
+downstream,2021,686,SEN,Senegal,1
+downstream,2021,688,SRB,Serbia,2
+downstream,2021,690,SYC,Seychelles,1
+downstream,2021,694,SLE,Sierra Leone,1
+downstream,2021,699,IND,India,3
+downstream,2021,702,SGP,Singapore,5
+downstream,2021,703,SVK,Slovakia,1
+downstream,2021,704,VNM,Viet Nam,5
+downstream,2021,705,SVN,Slovenia,2
+downstream,2021,706,SOM,Somalia,1
+downstream,2021,710,ZAF,South Africa,8
+downstream,2021,716,ZWE,Zimbabwe,1
+downstream,2021,724,ESP,Spain,6
+downstream,2021,728,SSD,South Sudan,1
+downstream,2021,729,SDN,Sudan,1
+downstream,2021,740,SUR,Suriname,1
+downstream,2021,748,SWZ,Eswatini,1
+downstream,2021,752,SWE,Sweden,3
+downstream,2021,757,CHE,Switzerland,1
+downstream,2021,760,SYR,Syria,1
+downstream,2021,762,TJK,Tajikistan,1
+downstream,2021,764,THA,Thailand,1
+downstream,2021,768,TGO,Togo,1
+downstream,2021,776,TON,Tonga,1
+downstream,2021,780,TTO,Trinidad and Tobago,1
+downstream,2021,784,ARE,United Arab Emirates,10
+downstream,2021,788,TUN,Tunisia,1
+downstream,2021,792,TUR,Türkiye,4
+downstream,2021,795,TKM,Turkmenistan,1
+downstream,2021,796,TCA,Turks and Caicos Isds,1
+downstream,2021,798,TUV,Tuvalu,1
+downstream,2021,800,UGA,Uganda,1
+downstream,2021,804,UKR,Ukraine,1
+downstream,2021,807,MKD,North Macedonia,1
+downstream,2021,818,EGY,Egypt,1
+downstream,2021,826,GBR,United Kingdom,7
+downstream,2021,834,TZA,United Rep. of Tanzania,1
+downstream,2021,842,USA,USA,37
+downstream,2021,854,BFA,Burkina Faso,1
+downstream,2021,858,URY,Uruguay,1
+downstream,2021,860,UZB,Uzbekistan,1
+downstream,2021,862,VEN,Venezuela,1
+downstream,2021,876,WLF,Wallis and Futuna Isds,1
+downstream,2021,882,WSM,Samoa,1
+downstream,2021,887,YEM,Yemen,1
+downstream,2021,894,ZMB,Zambia,1
+downstream,2025,4,AFG,Afghanistan,1
+downstream,2025,8,ALB,Albania,1
+downstream,2025,10,ATA,Antarctica,1
+downstream,2025,12,DZA,Algeria,1
+downstream,2025,16,ASM,American Samoa,1
+downstream,2025,20,AND,Andorra,1
+downstream,2025,24,AGO,Angola,1
+downstream,2025,28,ATG,Antigua and Barbuda,1
+downstream,2025,31,AZE,Azerbaijan,1
+downstream,2025,32,ARG,Argentina,1
+downstream,2025,36,AUS,Australia,6
+downstream,2025,40,AUT,Austria,3
+downstream,2025,44,BHS,Bahamas,1
+downstream,2025,48,BHR,Bahrain,1
+downstream,2025,50,BGD,Bangladesh,1
+downstream,2025,51,ARM,Armenia,1
+downstream,2025,52,BRB,Barbados,1
+downstream,2025,56,BEL,Belgium,1
+downstream,2025,60,BMU,Bermuda,1
+downstream,2025,64,BTN,Bhutan,1
+downstream,2025,68,BOL,Bolivia (Plurinational State of),1
+downstream,2025,70,BIH,Bosnia Herzegovina,1
+downstream,2025,72,BWA,Botswana,1
+downstream,2025,76,BRA,Brazil,1
+downstream,2025,84,BLZ,Belize,1
+downstream,2025,86,IOT,Br. Indian Ocean Terr.,1
+downstream,2025,90,SLB,Solomon Isds,1
+downstream,2025,92,VGB,Br. Virgin Isds,1
+downstream,2025,96,BRN,Brunei Darussalam,1
+downstream,2025,100,BGR,Bulgaria,1
+downstream,2025,104,MMR,Myanmar,1
+downstream,2025,108,BDI,Burundi,1
+downstream,2025,112,BLR,Belarus,1
+downstream,2025,116,KHM,Cambodia,1
+downstream,2025,120,CMR,Cameroon,1
+downstream,2025,124,CAN,Canada,2
+downstream,2025,132,CPV,Cabo Verde,1
+downstream,2025,136,CYM,Cayman Isds,1
+downstream,2025,140,CAF,Central African Rep.,1
+downstream,2025,144,LKA,Sri Lanka,1
+downstream,2025,148,TCD,Chad,1
+downstream,2025,152,CHL,Chile,1
+downstream,2025,156,CHN,China,227
+downstream,2025,162,CXR,Christmas Isds,1
+downstream,2025,166,CCK,Cocos Isds,1
+downstream,2025,170,COL,Colombia,1
+downstream,2025,174,COM,Comoros,1
+downstream,2025,178,COG,Congo,1
+downstream,2025,180,COD,Dem. Rep. of the Congo,1
+downstream,2025,184,COK,Cook Isds,1
+downstream,2025,188,CRI,Costa Rica,1
+downstream,2025,191,HRV,Croatia,1
+downstream,2025,192,CUB,Cuba,1
+downstream,2025,196,CYP,Cyprus,1
+downstream,2025,203,CZE,Czechia,2
+downstream,2025,204,BEN,Benin,1
+downstream,2025,208,DNK,Denmark,3
+downstream,2025,212,DMA,Dominica,1
+downstream,2025,214,DOM,Dominican Rep.,1
+downstream,2025,218,ECU,Ecuador,1
+downstream,2025,222,SLV,El Salvador,1
+downstream,2025,226,GNQ,Equatorial Guinea,1
+downstream,2025,231,ETH,Ethiopia,1
+downstream,2025,232,ERI,Eritrea,1
+downstream,2025,233,EST,Estonia,1
+downstream,2025,234,FRO,Faroe Isds,1
+downstream,2025,238,FLK,Falkland Isds (Malvinas),1
+downstream,2025,242,FJI,Fiji,2
+downstream,2025,246,FIN,Finland,1
+downstream,2025,251,FRA,France,7
+downstream,2025,258,PYF,French Polynesia,1
+downstream,2025,260,ATF,Fr. South Antarctic Terr.,1
+downstream,2025,262,DJI,Djibouti,1
+downstream,2025,266,GAB,Gabon,1
+downstream,2025,268,GEO,Georgia,1
+downstream,2025,270,GMB,Gambia,1
+downstream,2025,275,PSE,State of Palestine,1
+downstream,2025,276,DEU,Germany,44
+downstream,2025,288,GHA,Ghana,1
+downstream,2025,292,GIB,Gibraltar,1
+downstream,2025,296,KIR,Kiribati,1
+downstream,2025,300,GRC,Greece,1
+downstream,2025,304,GRL,Greenland,1
+downstream,2025,308,GRD,Grenada,1
+downstream,2025,316,GUM,Guam,1
+downstream,2025,320,GTM,Guatemala,1
+downstream,2025,324,GIN,Guinea,1
+downstream,2025,328,GUY,Guyana,1
+downstream,2025,332,HTI,Haiti,1
+downstream,2025,340,HND,Honduras,1
+downstream,2025,344,HKG,"China, Hong Kong SAR",6
+downstream,2025,348,HUN,Hungary,7
+downstream,2025,352,ISL,Iceland,1
+downstream,2025,360,IDN,Indonesia,1
+downstream,2025,364,IRN,Iran,1
+downstream,2025,368,IRQ,Iraq,1
+downstream,2025,372,IRL,Ireland,2
+downstream,2025,376,ISR,Israel,1
+downstream,2025,380,ITA,Italy,2
+downstream,2025,384,CIV,Côte d'Ivoire,1
+downstream,2025,388,JAM,Jamaica,1
+downstream,2025,392,JPN,Japan,1
+downstream,2025,398,KAZ,Kazakhstan,1
+downstream,2025,400,JOR,Jordan,1
+downstream,2025,404,KEN,Kenya,1
+downstream,2025,408,PRK,Dem. People's Rep. of Korea,1
+downstream,2025,410,KOR,Rep. of Korea,2
+downstream,2025,414,KWT,Kuwait,1
+downstream,2025,417,KGZ,Kyrgyzstan,1
+downstream,2025,418,LAO,Lao People's Dem. Rep.,1
+downstream,2025,422,LBN,Lebanon,1
+downstream,2025,426,LSO,Lesotho,1
+downstream,2025,428,LVA,Latvia,1
+downstream,2025,430,LBR,Liberia,1
+downstream,2025,434,LBY,Libya,1
+downstream,2025,440,LTU,Lithuania,1
+downstream,2025,442,LUX,Luxembourg,1
+downstream,2025,446,MAC,"China, Macao SAR",1
+downstream,2025,450,MDG,Madagascar,1
+downstream,2025,454,MWI,Malawi,1
+downstream,2025,458,MYS,Malaysia,1
+downstream,2025,462,MDV,Maldives,1
+downstream,2025,466,MLI,Mali,1
+downstream,2025,470,MLT,Malta,1
+downstream,2025,478,MRT,Mauritania,1
+downstream,2025,480,MUS,Mauritius,1
+downstream,2025,484,MEX,Mexico,1
+downstream,2025,490,S19,"Other Asia, nes",1
+downstream,2025,496,MNG,Mongolia,1
+downstream,2025,498,MDA,Rep. of Moldova,1
+downstream,2025,499,MNE,Montenegro,1
+downstream,2025,500,MSR,Montserrat,1
+downstream,2025,504,MAR,Morocco,1
+downstream,2025,508,MOZ,Mozambique,1
+downstream,2025,512,OMN,Oman,1
+downstream,2025,516,NAM,Namibia,1
+downstream,2025,520,NRU,Naoero,1
+downstream,2025,524,NPL,Nepal,1
+downstream,2025,528,NLD,Netherlands,8
+downstream,2025,531,CUW,Curaçao,1
+downstream,2025,533,ABW,Aruba,1
+downstream,2025,534,SXM,Sint Maarten,1
+downstream,2025,535,BES,Bonaire,1
+downstream,2025,540,NCL,New Caledonia,1
+downstream,2025,548,VUT,Vanuatu,1
+downstream,2025,554,NZL,New Zealand,4
+downstream,2025,558,NIC,Nicaragua,1
+downstream,2025,562,NER,Niger,1
+downstream,2025,566,NGA,Nigeria,1
+downstream,2025,570,NIU,Niue,1
+downstream,2025,574,NFK,Norfolk Isds,1
+downstream,2025,579,NOR,Norway,1
+downstream,2025,580,MNP,N. Mariana Isds,1
+downstream,2025,581,UMI,United States Minor Outlying Islands,1
+downstream,2025,583,FSM,FS Micronesia,1
+downstream,2025,584,MHL,Marshall Isds,1
+downstream,2025,585,PLW,Palau,1
+downstream,2025,586,PAK,Pakistan,1
+downstream,2025,591,PAN,Panama,1
+downstream,2025,598,PNG,Papua New Guinea,1
+downstream,2025,600,PRY,Paraguay,1
+downstream,2025,604,PER,Peru,1
+downstream,2025,608,PHL,Philippines,1
+downstream,2025,616,POL,Poland,10
+downstream,2025,620,PRT,Portugal,2
+downstream,2025,624,GNB,Guinea-Bissau,1
+downstream,2025,626,TLS,Timor-Leste,1
+downstream,2025,634,QAT,Qatar,1
+downstream,2025,642,ROU,Romania,1
+downstream,2025,643,RUS,Russian Federation,1
+downstream,2025,646,RWA,Rwanda,1
+downstream,2025,652,BLM,Saint Barthélemy,1
+downstream,2025,654,SHN,Saint Helena,1
+downstream,2025,659,KNA,Saint Kitts and Nevis,1
+downstream,2025,660,AIA,Anguilla,1
+downstream,2025,662,LCA,Saint Lucia,1
+downstream,2025,666,SPM,Saint Pierre and Miquelon,1
+downstream,2025,670,VCT,Saint Vincent and the Grenadines,1
+downstream,2025,674,SMR,San Marino,1
+downstream,2025,678,STP,Sao Tome and Principe,1
+downstream,2025,682,SAU,Saudi Arabia,1
+downstream,2025,686,SEN,Senegal,1
+downstream,2025,688,SRB,Serbia,2
+downstream,2025,690,SYC,Seychelles,1
+downstream,2025,694,SLE,Sierra Leone,1
+downstream,2025,699,IND,India,3
+downstream,2025,702,SGP,Singapore,2
+downstream,2025,703,SVK,Slovakia,1
+downstream,2025,704,VNM,Viet Nam,1
+downstream,2025,705,SVN,Slovenia,1
+downstream,2025,706,SOM,Somalia,1
+downstream,2025,710,ZAF,South Africa,11
+downstream,2025,716,ZWE,Zimbabwe,1
+downstream,2025,724,ESP,Spain,5
+downstream,2025,728,SSD,South Sudan,1
+downstream,2025,729,SDN,Sudan,1
+downstream,2025,740,SUR,Suriname,1
+downstream,2025,748,SWZ,Eswatini,1
+downstream,2025,752,SWE,Sweden,3
+downstream,2025,757,CHE,Switzerland,1
+downstream,2025,760,SYR,Syria,1
+downstream,2025,762,TJK,Tajikistan,1
+downstream,2025,764,THA,Thailand,1
+downstream,2025,768,TGO,Togo,1
+downstream,2025,772,TKL,Tokelau,1
+downstream,2025,776,TON,Tonga,1
+downstream,2025,780,TTO,Trinidad and Tobago,1
+downstream,2025,784,ARE,United Arab Emirates,2
+downstream,2025,788,TUN,Tunisia,1
+downstream,2025,792,TUR,Türkiye,2
+downstream,2025,795,TKM,Turkmenistan,1
+downstream,2025,796,TCA,Turks and Caicos Isds,1
+downstream,2025,798,TUV,Tuvalu,1
+downstream,2025,800,UGA,Uganda,1
+downstream,2025,804,UKR,Ukraine,1
+downstream,2025,807,MKD,North Macedonia,1
+downstream,2025,818,EGY,Egypt,1
+downstream,2025,826,GBR,United Kingdom,5
+downstream,2025,834,TZA,United Rep. of Tanzania,1
+downstream,2025,842,USA,USA,32
+downstream,2025,854,BFA,Burkina Faso,1
+downstream,2025,858,URY,Uruguay,1
+downstream,2025,860,UZB,Uzbekistan,1
+downstream,2025,862,VEN,Venezuela,1
+downstream,2025,876,WLF,Wallis and Futuna Isds,1
+downstream,2025,882,WSM,Samoa,1
+downstream,2025,887,YEM,Yemen,1
+downstream,2025,894,ZMB,Zambia,1
